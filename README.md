@@ -1,84 +1,125 @@
-# Roam plugin list
+<!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
+# Roam plugins
 
-The open part of the list at **[roam-plugins.opendev.page](https://roam-plugins.opendev.page)**, where you can look through plugins for Pi Roam and try them without installing anything.
+Every plugin we know for Pi Roam, the app for working with the AI agent Pi. Look through them here, or [search and try them in your browser](https://roam-plugins.opendev.page/?utm_source=github) without installing anything.
 
-A plugin is missing, or something about one is wrong? Change it here.
+**1,153 plugins · 11 tested and ready to try · last updated 27 December 2026, 18:27 UTC**
 
-## Add a plugin
+## Ready to try
 
-Any of these:
+These open in your browser with a short tour, with AI and without an account.
 
-- Paste its GitHub link at [roam-plugins.opendev.page/add](https://roam-plugins.opendev.page/add). No account needed.
-- [Open an issue](https://github.com/eyalev/roam-plugin-list/issues/new/choose) with the link.
-- Send a pull request that adds one line to `plugins.json`:
+| Plugin | What it does | Stars | Try |
+| --- | --- | ---: | --- |
+| **[Goal X](https://github.com/tmonk/pi-goal-x/tree/main/roam)**<br>by Thomas Monk | Give Pi a goal and it keeps working until it is done and checked. | 154 | **[Try it](https://roam-plugins.opendev.page/?p=pi-goal-x&utm_source=github)** |
+| **[Plan](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/plan)**<br>by Rui Carmo | A checklist beside the conversation that both you and Pi can change. | 71 | **[Try it](https://roam-plugins.opendev.page/?p=rcarmo.plan&utm_source=github)** |
+| **[Usage](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/usage)**<br>by Rui Carmo | Charts of the tokens and money your sessions used. | 71 | **[Try it](https://roam-plugins.opendev.page/?p=rcarmo.usage&utm_source=github)** |
+| **[Webterm](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/webterm)**<br>by Rui Carmo | A better terminal under the conversation, with pictures and search. | 71 | **[Try it](https://roam-plugins.opendev.page/?p=rcarmo.webterm&utm_source=github)** |
+| **[Themes](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/themes)**<br>by Rui Carmo | 56 colour themes, from Dracula and Nord to an old green terminal. | 71 | **[Try it](https://roam-plugins.opendev.page/?p=rcarmo.themes&utm_source=github)** |
+| **[Draw.io](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/drawio)**<br>by Rui Carmo | Open and edit diagrams inside Roam. | 71 | **[Try it](https://roam-plugins.opendev.page/?p=rcarmo.drawio&utm_source=github)** |
+| **[Viewer](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/viewer)**<br>by Rui Carmo | Shows drawings and 3D models next to the conversation. | 71 | **[Try it](https://roam-plugins.opendev.page/?p=rcarmo.viewer&utm_source=github)** |
+| **[Threads](https://github.com/dbachelder/pi-roam-threads)**<br>by Dan Bachelder | Sorts your sessions into Inbox, Working, Snoozed, Settled and Archived. | 57 | **[Try it](https://roam-plugins.opendev.page/?p=dbachelder.threads&utm_source=github)** |
+| **[Understanding](https://github.com/tmdgusya/Understanding)**<br>by tmdgusya | Learn a topic as a map. An idea lights up once you can explain it. | 38 | **[Try it](https://roam-plugins.opendev.page/?p=roach.understanding-map&utm_source=github)** |
+| **[Automation](https://github.com/badlogic/pi-roam-automation)**<br>by Mario Zechner | Wakes Pi on a timer to do a task and report back. | 28 | **[Try it](https://roam-plugins.opendev.page/?p=badlogic.automation&utm_source=github)** |
+| **[GenUI](https://github.com/sonlndv/pi-roam-plugins/tree/main/genui)**<br>by sonlndv | Answers you can touch: charts, sliders and choices inside the chat. | 14 | **[Try it](https://roam-plugins.opendev.page/?p=son.genui&utm_source=github)** |
 
-```json
-{"id":"someone.notes","name":"Notes","cat":"Notes, Learning & Onboarding","text":"Keeps notes beside a session.","by":"Someone","repo":"someone/pi-roam-notes","path":"plugins/notes"}
-```
+## All plugins, by group
 
-| Field | What |
-| --- | --- |
-| `id` | the `name` in the plugin's `plugin.json` |
-| `name` | what people call it, at most 60 characters |
-| `cat` | its group, one of those below |
-| `text` | what it does, in one plain sentence, at most 260 characters |
-| `by` | who made it |
-| `repo` | `owner/name` on GitHub, public |
-| `path` | the folder with `plugin.json`; leave it out when that is the top of the repository |
-| `url` | only when it is not on GitHub: its page |
+| Group | Plugins | For example |
+| --- | ---: | --- |
+| **[Approvals, Secrets &#38; Sign-in](groups/approvals-secrets-and-sign-in.md)** | 41 | Guardian, Secret Guard, Secrets |
+| **[Automation &#38; Scheduling](groups/automation-and-scheduling.md)** | 36 | Automation, Routines, Scheduler |
+| **[Chat Editing, Branching &#38; Quotes](groups/chat-editing-branching-and-quotes.md)** | 46 | Annotations, continuo comments, Pi Roam Annotations |
+| **[Cloud &#38; Subscription Providers](groups/cloud-and-subscription-providers.md)** | 38 | Howaboua Google, Antigravity, Antigravity |
+| **[Context, Compaction &#38; Memory](groups/context-compaction-and-memory.md)** | 44 | Agent Capsule, Thread Memory, Auto-Continue |
+| **[Editors, Terminals &#38; Dev Tools](groups/editors-terminals-and-dev-tools.md)** | 68 | Webterm, Lusor Phone Use, PCC |
+| **[Fun &#38; Games](groups/fun-and-games.md)** | 8 | Game lab, Arcade GameLab, Battle |
+| **[Git, PRs &#38; Code Review](groups/git-prs-and-code-review.md)** | 55 | GitHub Watch, GitHub Tracker, Auto-commit |
+| **[Inbox, Boards &#38; Notifications](groups/inbox-boards-and-notifications.md)** | 25 | Threads, Ascend, Attention home |
+| **[Inline Widgets, Visuals &#38; Canvas](groups/inline-widgets-visuals-and-canvas.md)** | 33 | GenUI, Cards, Inline Media |
+| **[Local Models, Routers &#38; Model Pickers](groups/local-models-routers-and-model-pickers.md)** | 45 | Antigravity, Model Picker, Aperture |
+| **[Messaging &#38; Collaboration](groups/messaging-and-collaboration.md)** | 69 | Disca, Inbox and Content, Pi Telegram |
+| **[Multi-Agent, Swarms &#38; Orchestration](groups/multi-agent-swarms-and-orchestration.md)** | 64 | Bots, Delegates, Kanbanestrator |
+| **[Notes, Learning &#38; Onboarding](groups/notes-learning-and-onboarding.md)** | 71 | Draw.io, Understanding, Journal |
+| **[Plans, Tasks, Skills &#38; MCP](groups/plans-tasks-skills-and-mcp.md)** | 34 | Goal X, Plan, MCP |
+| **[Quotas, Limits &#38; Cost](groups/quotas-limits-and-cost.md)** | 51 | Usage, Usage, Pi Usage |
+| **[Remote Access &#38; Host Utilities](groups/remote-access-and-host-utilities.md)** | 52 | Notify, Pi Backups, Roam API |
+| **[Sandboxes &#38; Machines](groups/sandboxes-and-machines.md)** | 36 | Tuist sandboxes, Boxery status, Hydra |
+| **[Search, Web &#38; Browsing](groups/search-web-and-browsing.md)** | 55 | Browser, 股票分析, Chrome |
+| **[Session Sidebar, Projects &#38; Naming](groups/session-sidebar-projects-and-naming.md)** | 81 | Drafts, Open project, Pi Sessions |
+| **[Telemetry, Speed &#38; Host Monitors](groups/telemetry-speed-and-host-monitors.md)** | 33 | Telemetry, Langfuse, Token Speed |
+| **[Themes &#38; Appearance](groups/themes-and-appearance.md)** | 64 | Themes, Catppuccin Frappé, Omarchy theme |
+| **[UI Layout, Input &#38; Accessibility](groups/ui-layout-input-and-accessibility.md)** | 58 | PowerToys, Version, Reader mode |
+| **[Voice, Dictation &#38; Media](groups/voice-dictation-and-media.md)** | 46 | Codex Audiogen, Pi Image Studio, Voice |
 
-Stars, dates, licence and version are read from GitHub every morning, so they are not in here.
+## Most stars
 
-What gets in: a real plugin for Pi Roam, in the open. Plain copies and forks without changes of their own are left out. Being listed does not mean anybody has checked the plugin's code.
+One plugin per repository. The stars belong to the whole repository.
 
-## Correct or remove one
+| Plugin | What it does | Stars | Try |
+| --- | --- | ---: | --- |
+| **[Tuist sandboxes](https://github.com/tuist/tuist/tree/main/pi-sandbox/roam)**<br>by Tuist | Linux and macOS sandboxes from Tuist as machines. The Macs come with Xcode and iOS simulators. | 5,895 | [Try it](https://roam-plugins.opendev.page/?p=tuist.sandboxes&utm_source=github) (untested) |
+| **[Lusor Phone Use](https://github.com/lusor-ai/lusor/tree/main/packages/pi/roam)**<br>by Lusor | Control real iPhones and Android phones and extract mobile app data through Lusor. | 1,560 | [Try it](https://roam-plugins.opendev.page/?p=lusor.phone-use&utm_source=github) (untested) |
+| **[Codex Audiogen](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/codex-audiogen)**<br>by Howaboua | Generate, extend, and audition stereo audio via Codex Sound. | 454 | [Try it](https://roam-plugins.opendev.page/?p=howaboua.audiogen&utm_source=github) (untested) |
+| **[Agent Capsule](https://github.com/agentcapsule/agent-capsule/tree/HEAD/integrations/pi-roam)**<br>by agentcapsule | Saves and imports text conversations without starting a model. | 275 | [Try it](https://roam-plugins.opendev.page/?p=agentcapsule.capsule&utm_source=github) (untested) |
+| **[Antigravity](https://github.com/PyModel/antigravity-mcp/tree/HEAD/roam)**<br>by PyModel | Adds the models of this device's Antigravity account. | 173 | [Try it](https://roam-plugins.opendev.page/?p=pymodel.antigravity&utm_source=github) (untested) |
+| **[Goal X](https://github.com/tmonk/pi-goal-x/tree/main/roam)**<br>by Thomas Monk | Give Pi a goal and it keeps working until it is done and checked. | 154 | **[Try it](https://roam-plugins.opendev.page/?p=pi-goal-x&utm_source=github)** |
+| **[股票分析](https://github.com/Weaxs/stock-analysis-plugin/tree/main/pi/roam)**<br>by Weaxs | 自选股、行情走势与六市场指数 | 125 | [Try it](https://roam-plugins.opendev.page/?p=weaxs.stock&utm_source=github) (untested) |
+| **[Boxery status](https://github.com/modem-dev/boxery/tree/master/pi-roam)**<br>by Modem | Boxery VM status below a session's message box: which VMs are running, and whether this session used one. | 121 | [Try it](https://roam-plugins.opendev.page/?p=modem.boxery&utm_source=github) (untested) |
+| **[Pi Image Studio](https://github.com/TGYD-helige/pi/tree/master/packages/pi-image-gen/roam/host)**<br>by TGYD-helige | Chat 侧栏预览与独立工作台，支持图片分支、版本对比与图片引用 | 100 | [Try it](https://roam-plugins.opendev.page/?p=pi-image-gen&utm_source=github) (untested) |
+| **[Forge](https://github.com/mgratzer/forge/tree/main/pi-roam)**<br>by Martin Gratzer | The forge lens for Pi Roam: a session pane that follows a forge skill run such as forge-ship or forge-review. | 89 | [Try it](https://roam-plugins.opendev.page/?p=mgratzer.forge&utm_source=github) (untested) |
+| **[Computer use](https://github.com/badlogic/pi-roam-computer-use)**<br>by Mario Zechner | Agents work with the apps of a Mac or a Windows PC in the background, without its pointer or its focus. People see and control its screen from their Pi. | 77 | [Try it](https://roam-plugins.opendev.page/?p=badlogic.mac-cu&utm_source=github) (untested) |
+| **[Hydra](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/hydra)**<br>by Rui Carmo | Connect Linux machines to Pi Roam over Iroh with a single-use installation command. | 71 | [Try it](https://roam-plugins.opendev.page/?p=rcarmo.hydra&utm_source=github) (untested) |
+| **[Annotations](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/annotations)**<br>by David Gasquez | Select text in a reply and type a note. Enter adds both to your draft, Shift+Enter adds a line, and Escape cancels. | 63 | [Try it](https://roam-plugins.opendev.page/?p=david.annotations&utm_source=github) (untested) |
+| **[Aperture](https://github.com/aliou/pi-ts-aperture/tree/main/packages/roam)**<br>by Aliou Diallo | Route models through a Tailscale Aperture gateway using ambient Tailscale authentication. | 63 | [Try it](https://roam-plugins.opendev.page/?p=aliou.aperture&utm_source=github) (untested) |
+| **[Threads](https://github.com/dbachelder/pi-roam-threads)**<br>by Dan Bachelder | Sorts your sessions into Inbox, Working, Snoozed, Settled and Archived. | 57 | **[Try it](https://roam-plugins.opendev.page/?p=dbachelder.threads&utm_source=github)** |
 
-The site's list has more plugins than `plugins.json`: most come from [pi-roam-directory](https://github.com/exomoon0/pi-roam-directory). To correct any plugin on the site, wherever it came from, add its id to `fixes.json` with only what should change:
+## Newest
 
-```json
-{
-  "someone.notes": { "text": "Keeps notes beside a session, and finds them again." },
-  "someone.old": { "hide": "The author asked to remove it" }
-}
-```
+| Plugin | What it does | First seen | Try |
+| --- | --- | --- | --- |
+| **[ntfy](https://github.com/oddship/pi-roam-plugins/tree/HEAD/plugins/oddship.ntfy)**<br>by oddship | Sends short phone notifications through ntfy topics when the agent finishes a task, needs input, or sends an approved one-line alert. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=oddship.ntfy&utm_source=github) (untested) |
+| **[Provider Usage](https://github.com/chrisbyboston/pi-roam-plugins/tree/HEAD/plugins/provider-usage)**<br>by chrisbyboston | Shows remaining quotas, reset times and credits for signed-in model providers in a title bar chip, a pop-up window and an agent tool. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=chrisbyboston.provider-usage&utm_source=github) (untested) |
+| **[Shell](https://github.com/lmy414/RoamBlocks/tree/HEAD/plugins/roamblocks-shell)**<br>by lmy414 | Rearranges the Pi Roam window into one top strip and a narrow left side bar holding New, Search, Inbox, Settings and the account. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=dev.roamblocks.shell&utm_source=github) (untested) |
+| **[Share via Tailscale](https://github.com/damnever/pi-roam-tailscale)**<br>by damnever | Shares Pi Roam over HTTPS with devices on the owner's Tailscale network from settings, with a copyable address and a one-time sign-in QR code. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=damnever.tailscale&utm_source=github) (untested) |
+| **[Device lock](https://github.com/asanchez75/pi-roam-lock-device-switcher)**<br>by asanchez75 | Adds a device button to the new-session screen and blocks agent tool calls that would move work to another device. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=adam.devicelock&utm_source=github) (untested) |
+| **[Chrome Sidebar](https://github.com/asanchez75/pi-roam-browser-sidebar/tree/HEAD/plugin)**<br>by asanchez75 | Shows Pi Roam in Chrome's side panel through a companion extension and lets the owner's sessions read and act in shared browser tabs. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=sidebar.tabs&utm_source=github) (untested) |
+| **[Gangway](https://github.com/IsroilovA/gangway/tree/HEAD/packages/plugin)**<br>by IsroilovA | Opens a Pi from any browser through a self-hosted hub, with guest sign-in, published pages, port forwards and remote computers. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=gangway.pi&utm_source=github) (untested) |
+| **[Mailer](https://github.com/geronimi73/pi-roam-mailer)**<br>by geronimi73 | Gives agents an IMAP/SMTP mail account to read an inbox, save attachments and send mail to allowed recipients. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=geronimo.mailer&utm_source=github) (untested) |
+| **[Pi Roam Loop](https://github.com/taokeqin/pi-roam-loop)**<br>by taokeqin | Gives the agent tools to repeat a prompt in the same conversation at a fixed interval or at a time it picks, and to list or stop loops. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=taokeqin.loop&utm_source=github) (untested) |
+| **[Pager](https://github.com/IsroilovA/pi-roam-pager)**<br>by IsroilovA | Sends browser push notifications to phones and computers when an agent finishes, fails, needs an answer or sends a message. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=aisroilov.pager&utm_source=github) (untested) |
+| **[Copilot web search](https://github.com/a7744hsc/pi-roam-copilot-search)**<br>by a7744hsc | Gives agents web search through a GitHub Copilot subscription and a tool that fetches public web pages as text. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=a7744hsc.copilot-search&utm_source=github) (untested) |
+| **[Terminal enhancements](https://github.com/umarahzamy/pi-roam-terminal)**<br>by umarahzamy | Adds font and appearance settings, a terminal list and keyboard handling to Pi Roam's built-in terminal, with a bundled Nerd Font. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=umarahzamy.terminal&utm_source=github) (untested) |
+| **[Roam Agent Environment](https://github.com/zhouyunsheng31/roam/tree/HEAD/agent)**<br>by zhouyunsheng31 | Adds Android/PRoot runtime facts from a local JSON file and the session ids to the agent's system prompt. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=roam.environment&utm_source=github) (untested) |
+| **[Feed](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/HEAD/plugins/pi-feed)**<br>by ram4-dev | Collects posts from Bluesky, GitHub, Hugging Face, arXiv, Hacker News and blogs, and has a chosen model pick and summarise them. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=ram4.feed&utm_source=github) (untested) |
+| **[Inline images](https://github.com/henriquebastos/pi-roam-plugins/tree/HEAD/plugins/inlineimages)**<br>by henriquebastos | Shows local SVG, PNG, JPEG and WebP files inline in final assistant answers where the answer has an image path marker. | 27 Dec | [Try it](https://roam-plugins.opendev.page/?p=henriquebastos.inlineimages&utm_source=github) (untested) |
 
-You can fix `name`, `cat`, `text` and `by`; `hide` takes the plugin off the site. A plugin's id is at the end of its address on the site, after `?p=`. If a plugin moved, change its line in `plugins.json`, or add one with the new place.
+## How often we check
 
-It is your plugin and you would rather not use GitHub for this? Write to hello@opendev.page.
+We look for new plugins every morning. How often we look again at one we know depends on how much happens there; a plugin that rests is checked less and less. The day of the last check is beside each plugin.
 
-## Before you send it
+| Checked | Which | Plugins |
+| --- | --- | ---: |
+| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 875 |
+| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 275 |
+| Every week | Changed in the last 2 months | 0 |
+| Every month | No change for longer than that, or archived by its author | 1 |
 
-`node check.mjs` tells you if something does not fit. It also runs on every pull request. A merged change is on the site the next morning.
+An AI has read the code of 63 of them before we listed them, and reads it again when it changes. The page of each group says which. That is no guarantee.
 
-## Groups
+**A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.**
 
-- Approvals, Secrets & Sign-in
-- Automation & Scheduling
-- Chat Editing, Branching & Quotes
-- Cloud & Subscription Providers
-- Context, Compaction & Memory
-- Editors, Terminals & Dev Tools
-- Fun & Games
-- Git, PRs & Code Review
-- Inbox, Boards & Notifications
-- Inline Widgets, Visuals & Canvas
-- Local Models, Routers & Model Pickers
-- Messaging & Collaboration
-- Multi-Agent, Swarms & Orchestration
-- Notes, Learning & Onboarding
-- Plans, Tasks, Skills & MCP
-- Quotas, Limits & Cost
-- Remote Access & Host Utilities
-- Sandboxes & Machines
-- Search, Web & Browsing
-- Session Sidebar, Projects & Naming
-- Telemetry, Speed & Host Monitors
-- Themes & Appearance
-- UI Layout, Input & Accessibility
-- Voice, Dictation & Media
+## The data
+
+[`data/all.json`](data/all.json) has everything on these pages, and its history shows what changed each day. `plugins.json` and `fixes.json` are the parts people can change.
+
+## Add, correct or remove one
+<a name="correct-or-remove-one"></a>
+
+Paste a GitHub link at [roam-plugins.opendev.page/add](https://roam-plugins.opendev.page/add?utm_source=github), no account needed. Or see [CONTRIBUTING.md](CONTRIBUTING.md) for issues, pull requests and corrections.
 
 ## Where it comes from
 
-Most of the site's list is [pi-roam-directory](https://github.com/exomoon0/pi-roam-directory) by exomoon0 (MIT); some plugins here were first found there or in [followdeKlerk's directory](https://github.com/followdeKlerk/pi-roam-directory). The rest is from our own search and from people who sent a link.
+Most of the list is [pi-roam-directory](https://github.com/exomoon0/pi-roam-directory) by exomoon0 (MIT); some plugins were first found there or in [followdeKlerk's directory](https://github.com/followdeKlerk/pi-roam-directory). The rest is from our own search and from people who sent a link. Stars, dates and licences are read from GitHub.
 
 Not made by the Roam team. The list is under the [MIT licence](LICENSE); every plugin has its own.
