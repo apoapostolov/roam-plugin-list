@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Remote Access &#38; Host Utilities
 
-[All groups](../README.md#all-plugins-by-group) · 52 plugins · last updated 27 December 2026, 18:35 UTC
+[All groups](../README.md#all-plugins-by-group) · 52 plugins · last updated 27 December 2026, 21:06 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -12,7 +12,7 @@
 | **[Pi Backups](https://github.com/forge-z/pi-roam-apps/tree/main/plugins/backups)**<br>by forge-z<br>Can’t be tried here | Owner-only readiness check and offline encrypted recovery kit for Scheduler, Proactive and Telegram side files. | 30 | 26 Dec | 27 Dec,<br>every day |
 | **[Roam API](https://github.com/thelaggingway/pi-roam-plugins/tree/main/roam-api)**<br>by Yash Jain<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=roam-api&utm_source=github) (untested) | Manage sessions and schedules through a scoped REST API, CLI or stdio MCP client. An owner must issue a key. | 20 | 27 Dec | 27 Dec,<br>every day |
 | **[Executor](https://github.com/thelaggingway/pi-roam-plugins/tree/main/executor)**<br>by Yash Jain<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=executor&utm_source=github) (untested) | Let sessions call connected apps through the host’s signed-in Executor CLI. Only use with trusted agents. | 20 | 27 Dec | 27 Dec,<br>every day |
-| **[Alerts](https://github.com/jan-bures/pi-roam-plugins/tree/main/alerts/plugin)**<br>by Jan Bureš<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.alerts&utm_source=github) (untested) | Web Push alerts on your phone and desktop when an agent needs you, fails or finishes, also with the page closed. | 5 | 22 Dec | 27 Dec,<br>every 3 days |
+| **[Alerts](https://github.com/jan-bures/pi-roam-plugins/tree/main/alerts/plugin)**<br>by Jan Bureš<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.alerts&utm_source=github) (untested) | Web Push alerts on your phone and desktop when an agent needs you, fails or finishes, also with the page closed. | 5 | 22 Dec | 27 Dec,<br>every day |
 | **[Pi Roam MCP Server](https://github.com/PurpleMyst/pi-roam-mcp-server)**<br>by Nicolò Francesco Maria Spingola<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=purplemyst.mcp&utm_source=github) (untested) | Connect MCP clients to Pi Roam as separate people. Manage workspaces and sessions, collaborate and follow updates. | 3 | 24 Dec | 27 Dec,<br>every 3 days |
 | **[Tailscale](https://github.com/itsaxon/pi-roam-tailscale)**<br>by itsaxon<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=itsaxon.tailscale&utm_source=github) (untested) | Tailscale Serve/Funnel port forwarding for AI agents and This device, one-switch automatic HTTPS Tailscale Serve for Pi Roam, and MagicDNS host admission without Radius. | 3 | 22 Dec | 27 Dec,<br>every 3 days |
 | **[Phone](https://github.com/souliane/pi-roam-factory/tree/main/plugins/phone)**<br>by Adrien Cossa<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=souliane.phone&utm_source=github) (untested) | Your phone says how many things wait for you in Pi's Inbox, with a link and not a word of what they are: one message once you have left Pi, no reminders, through an ntfy server you choose. | 2 | 25 Dec | 27 Dec,<br>every day |

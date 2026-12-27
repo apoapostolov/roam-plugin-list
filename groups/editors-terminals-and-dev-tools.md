@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Editors, Terminals &#38; Dev Tools
 
-[All groups](../README.md#all-plugins-by-group) · 68 plugins · 1 ready to try · last updated 27 December 2026, 18:35 UTC
+[All groups](../README.md#all-plugins-by-group) · 68 plugins · 1 ready to try · last updated 27 December 2026, 21:06 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -59,7 +59,7 @@
 | **[Code and diffs](https://github.com/michaelchiche/pi-roam-plugins/tree/main/plugins/code-diff)**<br>by Michael Chiche<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=satochiche.diffs&utm_source=github) (untested) | Read code snippets, Git patches and before-and-after comparisons in unified or side-by-side views. |  | 25 Dec | 27 Dec,<br>every day |
 | **[Figma MCP](https://github.com/michaelchiche/pi-roam-plugins/tree/main/plugins/figma)**<br>by Michael Chiche<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=satochiche.figma&utm_source=github) (untested) | Connect the official Figma MCP server to Pi Roam, subject to Figma OAuth registration approval. |  | 25 Dec | 27 Dec,<br>every day |
 | **[Terminal](https://github.com/FasalZein/pi-roam-arc/tree/main/terminal)**<br>by FasalZein<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=tothemoon.terminal&utm_source=github) (untested) | What runs in Herdr now (look only), and your old terminal Pi chats: start a new chat from one with a short note. |  | 25 Dec | 27 Dec,<br>every day |
-| **[Micromanager](https://github.com/zkamiyama/pi-micromanager/tree/main/roam)**<br>by zkamiyama<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=micromanager.studio&utm_source=github) (untested) | Review agent workflows, inspect QC results and manage local Git decisions as the Studio owner. |  | 24 Dec | 27 Dec,<br>every day |
+| **[Micromanager](https://github.com/zkamiyama/pi-micromanager/tree/main/roam)**<br>by zkamiyama<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=micromanager.studio&utm_source=github) (untested) | Review agent workflows, inspect QC results and manage local Git decisions as the Studio owner. |  | 24 Dec | 27 Dec,<br>every 3 days |
 | **[Background bash](https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/background-bash)**<br>by LJimmy9<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=jl.background-bash&utm_source=github) (untested) | A message to an agent interrupts its wait for a bash command or script, which goes on in the background. After 30 seconds the agent is asked whether there is a shorter way. |  | 24 Dec | 27 Dec,<br>every day |
 | **[Linear](https://github.com/moor84/pi-roam-linear)**<br>by Mikhail Medvedev<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.linear&utm_source=github) (untested) | Browse active Linear tickets by project in a session side pane, remembering the chosen project per Pi project or working folder. |  | 24 Dec | 27 Dec,<br>every 3 days |
 | **[T3 Code connector](https://github.com/idle-builders/pi-roam-t3)**<br>by idle.builders<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=idle.t3&utm_source=github) (untested) | Server-side T3 Code connector for Pi Roam plugins |  | 24 Dec | 27 Dec,<br>every 3 days |

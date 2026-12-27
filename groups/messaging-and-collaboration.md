@@ -1,12 +1,13 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Messaging &#38; Collaboration
 
-[All groups](../README.md#all-plugins-by-group) · 69 plugins · last updated 27 December 2026, 18:35 UTC
+[All groups](../README.md#all-plugins-by-group) · 69 plugins · 1 ready to try · last updated 27 December 2026, 21:06 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
 | Plugin | What it does | Stars | Changed | Checked |
 | --- | --- | ---: | --- | --- |
+| **[Questions](https://github.com/sudoish/pi-ask)**<br>by Thiago Pacheco<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=sudoish.ask&utm_source=github)** | Pi asks you with buttons to tap, instead of a long list to answer. | 1 | 24 Dec | 27 Dec,<br>every day |
 | **[Disca](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/disca)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.disca&utm_source=github) (untested) | Turn a session into a Discord regular with its own character and memory. | 454 | 25 Dec | 27 Dec,<br>every day |
 | **[Guests](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/guests)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.guests&utm_source=github) (untested) | Give ChatGPT Dot, Grok Bots and other outside agents a seat in your Pi Roam chats. | 454 | 25 Dec | 27 Dec,<br>every day |
 | **[Ask](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/ask)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.ask&utm_source=github) (untested) | Structured user questions and human handoffs in Pi Roam's Inbox. | 454 | 25 Dec | 27 Dec,<br>every day |
@@ -35,7 +36,6 @@
 | **[Connectors](https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-connectors)**<br>by Ying Xiang<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=geminixiang.connectors&utm_source=github) (untested) | Connect Notion, Linear, Sentry and other services from cards, over their official MCP servers. | 1 | 26 Dec | 27 Dec,<br>every day |
 | **[Inbox](https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-inbox)**<br>by Ying Xiang<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=geminixiang.inbox&utm_source=github) (untested) | What happens outside Pi Roam (GitHub, mail, chats, workers), collected as CloudEvents from mgrd. | 1 | 26 Dec | 27 Dec,<br>every day |
 | **[Telegram](https://github.com/aminvakil/pi-roam-telegram)**<br>by Amin Vakil<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=aminvakil.telegram&utm_source=github) (untested) | A Telegram bot for Pi Roam. A private chat for the owner and a separate session for each enabled group. | 1 | 26 Dec | 27 Dec,<br>every day |
-| **[Questions](https://github.com/sudoish/pi-ask)**<br>by Thiago Pacheco<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=sudoish.ask&utm_source=github) (untested) | Agents ask their questions as a card in the chat: pick one, pick several, yes or no, or a written answer, one after another, with the agent's recommendation marked. | 1 | 24 Dec | 27 Dec,<br>every 3 days |
 | **[Mattermost](https://github.com/oddship/pi-roam-plugins/tree/main/plugins/oddship.mattermost)**<br>by oddship<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=oddship.mattermost&utm_source=github) (untested) | Share scoped Mattermost operations with people and session agents. |  | 27 Dec | 27 Dec,<br>every day |
 | **[Mailer](https://github.com/geronimi73/pi-roam-mailer)**<br>by geronimi73<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=geronimo.mailer&utm_source=github) (untested) | Gives agents an IMAP/SMTP mail account to read an inbox, save attachments and send mail to allowed recipients.<br><sub>Code read by an AI on 27 Dec</sub> |  | 27 Dec | 27 Dec,<br>every day |
 | **[Decision cards](https://github.com/minhtri2710/inbox-roam)**<br>by Trần Minh Trí<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=beowulf.inbox&utm_source=github) (untested) | An agent asks several questions in one card; you answer in the conversation or the Inbox, and it gets one compact reply. |  | 27 Dec | 27 Dec,<br>every day |

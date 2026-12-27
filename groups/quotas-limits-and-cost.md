@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Quotas, Limits &#38; Cost
 
-[All groups](../README.md#all-plugins-by-group) · 51 plugins · 1 ready to try · last updated 27 December 2026, 18:35 UTC
+[All groups](../README.md#all-plugins-by-group) · 51 plugins · 1 ready to try · last updated 27 December 2026, 21:06 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -12,7 +12,7 @@
 | **[Usage](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/usage)**<br>by David Gasquez<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=david.usage&utm_source=github) (untested) | Track Pi's token usage and estimated costs, and check Codex and Antigravity subscription limits. | 63 | 26 Dec | 27 Dec,<br>every day |
 | **[Pi Usage](https://github.com/forge-z/pi-roam-apps/tree/main/plugins/usage)**<br>by forge-z<br>Can’t be tried here | Owner-only subscription usage in the cost popover and optional Telegram Status. | 30 | 26 Dec | 27 Dec,<br>every day |
 | **[Limits](https://github.com/Mayhopar/i-need-to-pi/tree/main/limits)**<br>by Mayhopar<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.limits&utm_source=github) (untested) | How much of your Claude and Codex plans is used, as rings at the foot of the sidebar. | 27 | 25 Dec | 27 Dec,<br>every day |
-| **[Usage](https://github.com/jan-bures/pi-roam-plugins/tree/main/usage/plugin)**<br>by Jan Bureš<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.usage&utm_source=github) (untested) | How much of your Claude, Codex and OpenCode Go plans is used and when the limits reset, and what Pi itself used per day and model. | 5 | 22 Dec | 27 Dec,<br>every 3 days |
+| **[Usage](https://github.com/jan-bures/pi-roam-plugins/tree/main/usage/plugin)**<br>by Jan Bureš<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.usage&utm_source=github) (untested) | How much of your Claude, Codex and OpenCode Go plans is used and when the limits reset, and what Pi itself used per day and model. | 5 | 22 Dec | 27 Dec,<br>every day |
 | **[Cache warming](https://github.com/cad0p/pi-config/tree/main/packages/cache-warming-policy)**<br>by Pier Carlo Cadoppi<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pc.cachewarming&utm_source=github) (untested) | Keeps a chat's prompt cache warm by the same rule as the pi CLI: when it is likely to save at least one cent. | 4 | 24 Dec | 27 Dec,<br>every day |
 | **[Limits](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-limits)**<br>by Ramiro Carnicer Souble<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=ram4.limits&utm_source=github) (untested) | What is left of each model provider's limits, always in the title bar, and the tokens and cost behind it. | 3 | 27 Dec | 27 Dec,<br>every day |
 | **[Usage](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/usage)**<br>by なるみ<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=narumiruna.usage&utm_source=github) (untested) | Check Codex limits, reset times and seven days of messages beside the conversation. Requires pi.providers, pi.transcript, pi.commands. | 3 | 25 Dec | 27 Dec,<br>every day |
