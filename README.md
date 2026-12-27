@@ -3,7 +3,7 @@
 
 Every plugin we know for Pi Roam, the app for working with the AI agent Pi. Look through them here, or [search and try them in your browser](https://roam-plugins.opendev.page/?utm_source=github) without installing anything.
 
-**1,153 plugins · 19 tested and ready to try · last updated 27 December 2026, 21:06 UTC**
+**1,153 plugins · 22 tested and ready to try · last updated 27 December 2026, 22:44 UTC**
 
 ## Ready to try
 
@@ -11,6 +11,9 @@ These open in your browser with a short tour, with AI and without an account.
 
 | Plugin | What it does | Stars |
 | --- | --- | ---: |
+| **[Cards](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/cards)**<br>by Howaboua<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.cards&utm_source=github)** | Pi answers with a card you can use: a list to tick, sliders, a small calculator. | 454 |
+| **[Ask](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/ask)**<br>by Howaboua<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.ask&utm_source=github)** | Pi puts its questions in your Inbox, and waits or goes on until you answer. | 454 |
+| **[Reactions](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/reactions)**<br>by Howaboua<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.reactions&utm_source=github)** | React to an answer with one tap, and Pi thinks again, goes on or checks it. | 454 |
 | **[Goal X](https://github.com/tmonk/pi-goal-x/tree/main/roam)**<br>by Thomas Monk<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pi-goal-x&utm_source=github)** | Give Pi a goal and it keeps working until it is done and checked. | 154 |
 | **[Plan](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/plan)**<br>by Rui Carmo<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=rcarmo.plan&utm_source=github)** | A checklist beside the conversation that both you and Pi can change. | 71 |
 | **[Usage](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/usage)**<br>by Rui Carmo<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=rcarmo.usage&utm_source=github)** | Charts of the tokens and money your sessions used. | 71 |
@@ -44,9 +47,9 @@ These open in your browser with a short tour, with AI and without an account.
 | **[Fun &#38; Games](groups/fun-and-games.md)** | 8 | Game lab, Arcade GameLab, Battle |
 | **[Git, PRs &#38; Code Review](groups/git-prs-and-code-review.md)** | 55 | GitHub Watch, GitHub Tracker, Auto-commit |
 | **[Inbox, Boards &#38; Notifications](groups/inbox-boards-and-notifications.md)** | 25 | Threads, Ascend, Attention home |
-| **[Inline Widgets, Visuals &#38; Canvas](groups/inline-widgets-visuals-and-canvas.md)** | 33 | GenUI, Cards, Inline Media |
+| **[Inline Widgets, Visuals &#38; Canvas](groups/inline-widgets-visuals-and-canvas.md)** | 33 | Cards, GenUI, Inline Media |
 | **[Local Models, Routers &#38; Model Pickers](groups/local-models-routers-and-model-pickers.md)** | 45 | Antigravity, Model Picker, Aperture |
-| **[Messaging &#38; Collaboration](groups/messaging-and-collaboration.md)** | 69 | Questions, Disca, Inbox and Content |
+| **[Messaging &#38; Collaboration](groups/messaging-and-collaboration.md)** | 69 | Ask, Questions, Inbox and Content |
 | **[Multi-Agent, Swarms &#38; Orchestration](groups/multi-agent-swarms-and-orchestration.md)** | 64 | Bots, Delegates, Kanbanestrator |
 | **[Notes, Learning &#38; Onboarding](groups/notes-learning-and-onboarding.md)** | 71 | Office, Understanding, Calendar |
 | **[Plans, Tasks, Skills &#38; MCP](groups/plans-tasks-skills-and-mcp.md)** | 34 | Goal X, Plan, Tasks |
@@ -108,8 +111,8 @@ We look for new plugins every morning. How often we look again at one we know de
 
 | Checked | Which | Plugins |
 | --- | --- | ---: |
-| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 885 |
-| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 265 |
+| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 884 |
+| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 266 |
 | Every week | Changed in the last 2 months | 0 |
 | Every month | No change for longer than that, or archived by its author | 1 |
 

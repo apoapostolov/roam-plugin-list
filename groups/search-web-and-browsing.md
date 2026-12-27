@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Search, Web &#38; Browsing
 
-[All groups](../README.md#all-plugins-by-group) · 55 plugins · last updated 27 December 2026, 21:06 UTC
+[All groups](../README.md#all-plugins-by-group) · 55 plugins · last updated 27 December 2026, 22:44 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -23,7 +23,7 @@
 | **[Browser](https://github.com/jan-bures/pi-roam-plugins/tree/main/browser/plugin)**<br>by Jan Bureš<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.browser&utm_source=github) (untested) | A browser beside the chat that you and the agent share: it runs on Pi's machine, and both see and use the same pages. | 5 | 22 Dec | 27 Dec,<br>every day |
 | **[Feed](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/HEAD/plugins/pi-feed)**<br>by ram4-dev<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=ram4.feed&utm_source=github) (untested) | Collects posts from Bluesky, GitHub, Hugging Face, arXiv, Hacker News and blogs, and has a chosen model pick and summarise them.<br><sub>Code read by an AI on 27 Dec</sub> | 3 | 27 Dec | 27 Dec,<br>every day |
 | **[Browser](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/browser)**<br>by なるみ<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=narumiruna.browser&utm_source=github) (untested) | Browse with Pi in a temporary Chromium session, test layouts and send visual feedback. | 3 | 25 Dec | 27 Dec,<br>every day |
-| **[Tickerz numbers](https://github.com/tickerzhq/tickerz-open/tree/main/pi-roam)**<br>by Tickerz<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=tickerz.numbers&utm_source=github) (untested) | Follow a public number from Tickerz. The signature is checked in your Pi before the number is shown. | 3 | 24 Dec | 27 Dec,<br>every day |
+| **[Tickerz numbers](https://github.com/tickerzhq/tickerz-open/tree/main/pi-roam)**<br>by Tickerz<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=tickerz.numbers&utm_source=github) (untested) | Follow a public number from Tickerz. The signature is checked in your Pi before the number is shown. | 3 | 24 Dec | 27 Dec,<br>every 3 days |
 | **[Web search and fetch](https://github.com/crpier/dotfiles/tree/main/pi-roam-plugins/web-tools)**<br>by Cristian Piersinaru<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=crpier.web-tools&utm_source=github) (untested) | Search via Exa and Tavily and read public pages without a browser. | 3 | 22 Dec | 27 Dec,<br>every 3 days |
 | **[Firecrawl web](https://github.com/shariqriazz/pi-roam-power-pack/tree/main/plugins/firecrawl)**<br>by Shariq Riaz<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=powerpack.firecrawl&utm_source=github) (untested) | Direct Firecrawl v2 web search, JavaScript-rendered scraping, and developer index search with encrypted key storage and no CLI dependency. Requires pi.secrets. | 2 | 27 Dec | 27 Dec,<br>every day |
 | **[Web fetch](https://github.com/shariqriazz/pi-roam-power-pack/tree/main/plugins/webfetch)**<br>by Shariq Riaz<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=powerpack.webfetch&utm_source=github) (untested) | SSRF-safe HTTP and HTTPS URL fetching with HTML-to-Markdown conversion and per-workspace controls. | 2 | 27 Dec | 27 Dec,<br>every day |

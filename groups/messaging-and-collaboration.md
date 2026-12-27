@@ -1,18 +1,18 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Messaging &#38; Collaboration
 
-[All groups](../README.md#all-plugins-by-group) · 69 plugins · 1 ready to try · last updated 27 December 2026, 21:06 UTC
+[All groups](../README.md#all-plugins-by-group) · 69 plugins · 3 ready to try · last updated 27 December 2026, 22:44 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
 | Plugin | What it does | Stars | Changed | Checked |
 | --- | --- | ---: | --- | --- |
+| **[Ask](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/ask)**<br>by Howaboua<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.ask&utm_source=github)** | Pi puts its questions in your Inbox, and waits or goes on until you answer. | 454 | 25 Dec | 27 Dec,<br>every day |
+| **[Reactions](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/reactions)**<br>by Howaboua<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.reactions&utm_source=github)** | React to an answer with one tap, and Pi thinks again, goes on or checks it. | 454 | 25 Dec | 27 Dec,<br>every day |
 | **[Questions](https://github.com/sudoish/pi-ask)**<br>by Thiago Pacheco<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=sudoish.ask&utm_source=github)** | Pi asks you with buttons to tap, instead of a long list to answer. | 1 | 24 Dec | 27 Dec,<br>every day |
 | **[Disca](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/disca)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.disca&utm_source=github) (untested) | Turn a session into a Discord regular with its own character and memory. | 454 | 25 Dec | 27 Dec,<br>every day |
 | **[Guests](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/guests)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.guests&utm_source=github) (untested) | Give ChatGPT Dot, Grok Bots and other outside agents a seat in your Pi Roam chats. | 454 | 25 Dec | 27 Dec,<br>every day |
-| **[Ask](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/ask)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.ask&utm_source=github) (untested) | Structured user questions and human handoffs in Pi Roam's Inbox. | 454 | 25 Dec | 27 Dec,<br>every day |
 | **[Comms](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/agent-comms)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.comms&utm_source=github) (untested) | Persistent notes, conversation history, context rollover, discussion board, and /swarm viewer. | 454 | 25 Dec | 27 Dec,<br>every day |
-| **[Reactions](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/reactions)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.reactions&utm_source=github) (untested) | React to a finished reply and send feedback to the agent. | 454 | 25 Dec | 27 Dec,<br>every day |
 | **[Suggestions](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/suggestions)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.suggestions&utm_source=github) (untested) | Drafts your next message after a reply. You decide whether to send it. | 454 | 25 Dec | 27 Dec,<br>every day |
 | **[Inbox and Content](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/main/needs-you)**<br>by T3 Labs<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=superdao.needs-you&utm_source=github) (untested) | An Inbox and a Content page for you and your company: people who wait in Gmail and Beeper with a suggested reply, and post ideas that become Typefully drafts. Nothing is ever sent or published. | 37 | 23 Dec | 27 Dec,<br>every day |
 | **[Pi Telegram](https://github.com/forge-z/pi-roam-apps/tree/main/plugins/telegram)**<br>by forge-z<br>Can’t be tried here | Continue an existing Pi Roam session from an allowlisted Telegram private chat. | 30 | 26 Dec | 27 Dec,<br>every day |

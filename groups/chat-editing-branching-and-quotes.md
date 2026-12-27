@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Chat Editing, Branching &#38; Quotes
 
-[All groups](../README.md#all-plugins-by-group) · 46 plugins · 2 ready to try · last updated 27 December 2026, 21:06 UTC
+[All groups](../README.md#all-plugins-by-group) · 46 plugins · 2 ready to try · last updated 27 December 2026, 22:44 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
