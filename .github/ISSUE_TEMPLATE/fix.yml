@@ -1,0 +1,17 @@
+name: Something is wrong
+description: A name, a text, a group, a link, or a plugin that should not be listed
+title: "Fix: "
+body:
+  - type: input
+    id: which
+    attributes:
+      label: Which plugin
+      description: Its name or its address on the site
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change
+    validations:
+      required: true

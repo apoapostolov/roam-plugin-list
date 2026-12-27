@@ -1,0 +1,16 @@
+name: Add a plugin
+description: A plugin for Pi Roam that is not in the list
+title: "Add: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Its GitHub link
+      placeholder: https://github.com/someone/pi-roam-notes
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does, in a sentence
+      description: Optional. Otherwise we take what the plugin says about itself.
