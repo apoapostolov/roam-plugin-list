@@ -3,7 +3,7 @@
 
 Every plugin we know for Pi Roam, the app for working with the AI agent Pi. Look through them here, or [search and try them in your browser](https://roam-plugins.opendev.page/?utm_source=github) without installing anything.
 
-**1,153 plugins · 11 tested and ready to try · last updated 27 December 2026, 18:27 UTC**
+**1,153 plugins · 11 tested and ready to try · last updated 27 December 2026, 18:35 UTC**
 
 ## Ready to try
 

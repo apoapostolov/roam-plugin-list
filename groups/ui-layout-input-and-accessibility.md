@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # UI Layout, Input &#38; Accessibility
 
-[All groups](../README.md#all-plugins-by-group) · 58 plugins · last updated 27 December 2026, 18:27 UTC
+[All groups](../README.md#all-plugins-by-group) · 58 plugins · last updated 27 December 2026, 18:35 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -23,7 +23,7 @@
 | **[IME Fix](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-ime-fix)**<br>by Kevin (xingkaixin) | Keep the Enter that commits IME text from sending a Pi Roam message in WebKit. | 1 | 22 Dec | 27 Dec,<br>every 3 days | [Try it](https://roam-plugins.opendev.page/?p=xingkaixin.ime-fix&utm_source=github) (untested) |
 | **[Rich Composer](https://github.com/rgbkrk/pi-plugins/tree/main/plugins/composer)**<br>by Kyle Kelley | Wordgard-powered rich text composer for Pi Roam: inline formatting, code blocks, lists, mention chips, editable dictated spans, and atomic range splices with exact-span polish shimmer. |  | 27 Dec | 27 Dec,<br>every day | [Try it](https://roam-plugins.opendev.page/?p=rgbkrk.composer&utm_source=github) (untested) |
 | **[Vim](https://github.com/gefersonhess/pi-roam-plugins/tree/HEAD/plugins/vim)**<br>by gefersonhess | Adds Vim-style keys to the message composer and conversation, including copying the latest code block or answer.<br><sub>Code read by an AI on 27 Dec, changed since</sub> |  | 27 Dec | 27 Dec,<br>every day | [Try it](https://roam-plugins.opendev.page/?p=gefersonhess.vim&utm_source=github) (untested) |
-| **[Components](https://github.com/jal-co/pi-roam-stuff/tree/HEAD/plugins/kit)**<br>by jal-co | Shared library of interface components that other Pi Roam plugins use.<br><sub>Code read by an AI on 27 Dec, changed since</sub> |  | 27 Dec | 27 Dec,<br>every day | [Try it](https://roam-plugins.opendev.page/?p=jalco.kit&utm_source=github) (untested) |
+| **[Components](https://github.com/jal-co/pi-roam-stuff/tree/HEAD/plugins/kit)**<br>by jal-co | Shared library of interface components that other Pi Roam plugins use.<br><sub>Code read by an AI on 27 Dec</sub> |  | 27 Dec | 27 Dec,<br>every day | [Try it](https://roam-plugins.opendev.page/?p=jalco.kit&utm_source=github) (untested) |
 | **[Focus message input](https://github.com/Mt1Gr/agents-native-slopware/tree/main/pi-roam/plugins/focus-input)**<br>by Mt1Gr | Return to the active conversation’s composer at the caret. |  | 27 Dec | 27 Dec,<br>every day | [Try it](https://roam-plugins.opendev.page/?p=mtgr.focus-input&utm_source=github) (untested) |
 | **[Workbench](https://github.com/gefersonhess/pi-roam-plugins/tree/HEAD/plugins/workbench)**<br>by gefersonhess | A wide conversation column with quieter code blocks and short file links. |  | 27 Dec | 27 Dec,<br>every day | [Try it](https://roam-plugins.opendev.page/?p=gefersonhess.workbench&utm_source=github) (untested) |
 | **[Studio](https://github.com/unreallucas/pi-roam-plugins/tree/HEAD/packages/studio)**<br>by unreallucas | Replaces Pi's title bar, sidebar, tabs, Home and chat look, and draws each session as a pixel creature.<br><sub>Code read by an AI on 27 Dec, changed since</sub> |  | 27 Dec | 27 Dec,<br>every day | [Try it](https://roam-plugins.opendev.page/?p=tung.studio&utm_source=github) (untested) |

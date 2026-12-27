@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Plans, Tasks, Skills &#38; MCP
 
-[All groups](../README.md#all-plugins-by-group) · 34 plugins · 2 ready to try · last updated 27 December 2026, 18:27 UTC
+[All groups](../README.md#all-plugins-by-group) · 34 plugins · 2 ready to try · last updated 27 December 2026, 18:35 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
