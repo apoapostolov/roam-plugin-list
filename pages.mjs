@@ -15,8 +15,9 @@ const slug = (g) => g.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, 
 const site = (p) => SITE + '/?p=' + encodeURIComponent(p.id) + '&utm_source=github';
 const cadence = (d) => ({ 1: 'every day', 7: 'every week', 30: 'every month' })[d] || 'every ' + d + ' days';
 const table = (head, rows) => '| ' + head.join(' | ') + ' |\n|' + head.map((h) => (h === 'Stars' || h === 'Plugins' ? ' ---: |' : ' --- |')).join('') + '\n' + rows.map((r) => '| ' + r.join(' | ') + ' |').join('\n') + '\n';
-const name = (p) => '**' + link(p.name, p.url) + '**<br>by ' + text(p.by), stars = (p) => (p.stars ? n(p.stars) : '');
-const tryIt = (p) => (p.try === 'ready' ? '**[Try it](' + site(p) + ')**' : p.try === 'maybe' ? '[Try it](' + site(p) + ') (untested)' : 'Not possible');
+// Try it stands under the name: a column of its own is off the screen on a phone.
+const name = (p) => '**' + link(p.name, p.url) + '**<br>by ' + text(p.by) + '<br>' + tryIt(p), stars = (p) => (p.stars ? n(p.stars) : '');
+const tryIt = (p) => (p.try === 'ready' ? '**[Try&nbsp;it](' + site(p) + ')**' : p.try === 'maybe' ? '[Try&nbsp;it](' + site(p) + ') (untested)' : 'Can’t be tried here');
 const read = (p) => (p.read ? '<br><sub>Code read by an AI on ' + day(p.read) + (p.changedSinceRead ? ', changed since' : '') + '</sub>' : '');
 const byStars = (a, b) => (b.stars || 0) - (a.stars || 0) || (b.updated || '').localeCompare(a.updated || '') || a.id.localeCompare(b.id);
 const oneEach = (list, max) => { const seen = new Set(), out = []; for (const p of list) { const k = p.repo || p.id; if (seen.has(k)) continue; seen.add(k); out.push(p); if (out.length === max) break; } return out; }; // a repository with 20 plugins takes one line
@@ -36,7 +37,7 @@ Every plugin we know for Pi Roam, the app for working with the AI agent Pi. Look
 
 These open in your browser with a short tour, with AI and without an account.
 
-${table(['Plugin', 'What it does', 'Stars', 'Try'], ready.map((p) => [name(p), text(p.text), stars(p), tryIt(p)]))}
+${table(['Plugin', 'What it does', 'Stars'], ready.map((p) => [name(p), text(p.text), stars(p)]))}
 ## All plugins, by group
 
 ${table(['Group', 'Plugins', 'For example'], groups.map((g) => { const l = of(g); return ['**[' + text(g) + '](groups/' + slug(g) + '.md)**', n(l.length), oneEach(l, 3).map((p) => text(p.name)).join(', ')]; }))}
@@ -44,10 +45,10 @@ ${table(['Group', 'Plugins', 'For example'], groups.map((g) => { const l = of(g)
 
 One plugin per repository. The stars belong to the whole repository.
 
-${table(['Plugin', 'What it does', 'Stars', 'Try'], oneEach([...plugins].filter((p) => p.stars).sort(byStars), 15).map((p) => [name(p), text(p.text), stars(p), tryIt(p)]))}
+${table(['Plugin', 'What it does', 'Stars'], oneEach([...plugins].filter((p) => p.stars).sort(byStars), 15).map((p) => [name(p), text(p.text), stars(p)]))}
 ## Newest
 
-${table(['Plugin', 'What it does', 'First seen', 'Try'], oneEach([...plugins].filter((p) => p.added).sort((a, b) => b.added.localeCompare(a.added)), 15).map((p) => [name(p), text(p.text), day(p.added), tryIt(p)]))}
+${table(['Plugin', 'What it does', 'First seen'], oneEach([...plugins].filter((p) => p.added).sort((a, b) => b.added.localeCompare(a.added)), 15).map((p) => [name(p), text(p.text), day(p.added)]))}
 ## How often we check
 
 We look for new plugins every morning. How often we look again at one we know depends on how much happens there; a plugin that rests is checked less and less. The day of the last check is beside each plugin.
@@ -82,5 +83,5 @@ for (const g of groups) { const l = of(g), able = l.filter((p) => p.try === 'rea
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. ${CARE}
 
-${table(['Plugin', 'What it does', 'Stars', 'Changed', 'Checked', 'Try'], l.map((p) => [name(p), text(p.text) + read(p), stars(p), day(p.updated), p.checked ? day(p.checked) + ',<br>' + cadence(p.every) : '', tryIt(p)]))}`); }
+${table(['Plugin', 'What it does', 'Stars', 'Changed', 'Checked'], l.map((p) => [name(p), text(p.text) + read(p), stars(p), day(p.updated), p.checked ? day(p.checked) + ',<br>' + cadence(p.every) : '']))}`); }
 console.log('README.md and ' + groups.length + ' group pages, ' + plugins.length + ' plugins, ' + stamp);
