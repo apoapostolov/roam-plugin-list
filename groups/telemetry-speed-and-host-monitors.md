@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Telemetry, Speed &#38; Host Monitors
 
-[All groups](../README.md#all-plugins-by-group) · 33 plugins · last updated 27 December 2026, 22:44 UTC
+[All groups](../README.md#all-plugins-by-group) · 33 plugins · last updated 28 December 2026, 06:37 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 

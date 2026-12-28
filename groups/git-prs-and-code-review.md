@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Git, PRs &#38; Code Review
 
-[All groups](../README.md#all-plugins-by-group) · 55 plugins · last updated 27 December 2026, 22:44 UTC
+[All groups](../README.md#all-plugins-by-group) · 55 plugins · last updated 28 December 2026, 06:37 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -18,7 +18,7 @@
 | **[Pull request](https://github.com/mgratzer/pi-roam-plugins/tree/main/plugins/pull-request)**<br>by Martin Gratzer<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=mgratzer.pull-request&utm_source=github) (untested) | Shows a session's pull requests under the message box: the number and whether it is failing, waiting for review, approved, merged and so on; and on the sidebar's sessions which have one. Read with the gh command on the session's machine. Requires pi.coding,… | 7 | 23 Dec | 27 Dec,<br>every 3 days |
 | **[Worktrees](https://github.com/uesyn/dotfiles/tree/main/home-manager/pi-roam/plugins/worktrees)**<br>by uesyn<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.worktrees&utm_source=github) (untested) | Create and switch Git worktrees within a Coding project. | 6 | 27 Dec | 27 Dec,<br>every day |
 | **[GitHub Read Only](https://github.com/uesyn/dotfiles/tree/HEAD/home-manager/pi-roam/plugins/github-read)**<br>by uesyn<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.github&utm_source=github) (untested) | Read-only agent tools for GitHub.com and GitHub Enterprise repositories. | 6 | 26 Dec | 27 Dec,<br>every day |
-| **[Git editor](https://github.com/cad0p/pi-config/tree/main/packages/git-editor-env)**<br>by Pier Carlo Cadoppi<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pc.giteditor&utm_source=github) (untested) | An agent's git never waits for an editor: it keeps the message git wrote, as in the pi CLI. | 4 | 24 Dec | 27 Dec,<br>every day |
+| **[Git editor](https://github.com/cad0p/pi-config/tree/main/packages/git-editor-env)**<br>by Pier Carlo Cadoppi<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pc.giteditor&utm_source=github) (untested) | An agent's git never waits for an editor: it keeps the message git wrote, as in the pi CLI. | 4 | 24 Dec | 27 Dec,<br>every 3 days |
 | **[GitHub PRs](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-github-prs)**<br>by Ramiro Carnicer Souble<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=ram4.github-prs&utm_source=github) (untested) | Open GitHub pull requests from Pi Roam conversations, inspect CI and diffs, review and merge them, and let agents review too. | 3 | 27 Dec | 27 Dec,<br>every day |
 | **[GitHub](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/github)**<br>by なるみ<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=narumiruna.github&utm_source=github) (untested) | Browse GitHub issues, pull requests and Actions beside your conversation. | 3 | 25 Dec | 27 Dec,<br>every day |
 | **[Verdicts](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-verdicts)**<br>by Ramiro Carnicer Souble<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=ram4.verdicts&utm_source=github) (untested) | Puts the verdict of a collie's verifier on GitHub as a check, by a GitHub App of your own, so a repository can refuse to merge what nobody verified. | 3 | 24 Dec | 27 Dec,<br>every day |

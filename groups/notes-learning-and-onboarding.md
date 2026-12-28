@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Notes, Learning &#38; Onboarding
 
-[All groups](../README.md#all-plugins-by-group) · 71 plugins · 5 ready to try · last updated 27 December 2026, 22:44 UTC
+[All groups](../README.md#all-plugins-by-group) · 71 plugins · 5 ready to try · last updated 28 December 2026, 06:37 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -40,7 +40,7 @@
 | **[Auto-Learn](https://github.com/skeltavik/harness-plugins/tree/HEAD/roam/auto-learn)**<br>by skeltavik<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=skeltavik.auto-learn&utm_source=github) (untested) | Lets you explore personal memories, living pages and reference collections across sessions. |  | 27 Dec | 27 Dec,<br>every day |
 | **[Raccoon](https://github.com/crpier/pi-roam-raccoon)**<br>by Cristian Piersinaru<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=raccoon.knowledge&utm_source=github) (untested) | Personal knowledge, memory, dreaming and scheduled follow-ups for owner-only sessions. |  | 27 Dec | 27 Dec,<br>every day |
 | **[Tutor](https://github.com/unreallucas/pi-roam-plugins/tree/HEAD/packages/tutor)**<br>by unreallucas<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=tung.tutor&utm_source=github) (untested) | Teaches a topic by questions in chat, tracks skill levels and reviews, and can keep a study note.<br><sub>Code read by an AI on 27 Dec, changed since</sub> |  | 27 Dec | 27 Dec,<br>every day |
-| **[Starter](https://github.com/lmy414/RoamBlocks/tree/HEAD/plugins/roamblocks-starter)**<br>by lmy414<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=dev.roamblocks.starter&utm_source=github) (untested) | Example plugin that adds a counter item with a stored number and a +1 button for people allowed to change it.<br><sub>Code read by an AI on 27 Dec</sub> |  | 27 Dec | 27 Dec,<br>every day |
+| **[Starter](https://github.com/lmy414/RoamBlocks/tree/HEAD/plugins/roamblocks-starter)**<br>by lmy414<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=dev.roamblocks.starter&utm_source=github) (untested) | Example plugin that adds a counter item with a stored number and a +1 button for people allowed to change it.<br><sub>Code read by an AI on 27 Dec</sub> |  | 27 Dec | 28 Dec,<br>every day |
 | **[Notes](https://github.com/unreallucas/pi-roam-plugins/tree/HEAD/packages/notes)**<br>by unreallucas<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=tung.notes&utm_source=github) (untested) | Links Obsidian notes to sessions so the agent can read them and change them when asked.<br><sub>Code read by an AI on 27 Dec</sub> |  | 27 Dec | 27 Dec,<br>every day |
 | **[pi-context](https://github.com/seongju0/pi-context)**<br>by seongju0<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=seongju.pi-context&utm_source=github) (untested) | Reads and updates project briefs and topics that pi-context keeps on your machine. |  | 27 Dec | 27 Dec,<br>every day |
 | **[Loom](https://github.com/yersonargotev/loom-code/tree/HEAD/loom)**<br>by yersonargotev<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=yerson.loom&utm_source=github) (untested) | Walks through Matt Pocock's skills step by step, in Spanish. |  | 26 Dec | 27 Dec,<br>every day |

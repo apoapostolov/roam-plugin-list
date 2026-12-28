@@ -3,7 +3,7 @@
 
 Every plugin we know for Pi Roam, the app for working with the AI agent Pi. Look through them here, or [search and try them in your browser](https://roam-plugins.opendev.page/?utm_source=github) without installing anything.
 
-**1,153 plugins · 22 tested and ready to try · last updated 27 December 2026, 22:44 UTC**
+**1,158 plugins · 22 tested and ready to try · last updated 28 December 2026, 06:37 UTC**
 
 ## Ready to try
 
@@ -40,8 +40,8 @@ These open in your browser with a short tour, with AI and without an account.
 | --- | ---: | --- |
 | **[Approvals, Secrets &#38; Sign-in](groups/approvals-secrets-and-sign-in.md)** | 41 | Guardian, Secret Guard, Secrets |
 | **[Automation &#38; Scheduling](groups/automation-and-scheduling.md)** | 36 | Automation, Routines, Scheduler |
-| **[Chat Editing, Branching &#38; Quotes](groups/chat-editing-branching-and-quotes.md)** | 46 | Side chats, Idea Picker, Annotations |
-| **[Cloud &#38; Subscription Providers](groups/cloud-and-subscription-providers.md)** | 38 | Howaboua Google, Antigravity, Antigravity |
+| **[Chat Editing, Branching &#38; Quotes](groups/chat-editing-branching-and-quotes.md)** | 47 | Side chats, Idea Picker, Annotations |
+| **[Cloud &#38; Subscription Providers](groups/cloud-and-subscription-providers.md)** | 39 | Howaboua Google, Antigravity, Antigravity |
 | **[Context, Compaction &#38; Memory](groups/context-compaction-and-memory.md)** | 44 | Agent Capsule, Thread Memory, Auto-Continue |
 | **[Editors, Terminals &#38; Dev Tools](groups/editors-terminals-and-dev-tools.md)** | 68 | Webterm, Lusor Phone Use, PCC |
 | **[Fun &#38; Games](groups/fun-and-games.md)** | 8 | Game lab, Arcade GameLab, Battle |
@@ -50,16 +50,16 @@ These open in your browser with a short tour, with AI and without an account.
 | **[Inline Widgets, Visuals &#38; Canvas](groups/inline-widgets-visuals-and-canvas.md)** | 33 | Cards, GenUI, Inline Media |
 | **[Local Models, Routers &#38; Model Pickers](groups/local-models-routers-and-model-pickers.md)** | 45 | Antigravity, Model Picker, Aperture |
 | **[Messaging &#38; Collaboration](groups/messaging-and-collaboration.md)** | 69 | Ask, Questions, Inbox and Content |
-| **[Multi-Agent, Swarms &#38; Orchestration](groups/multi-agent-swarms-and-orchestration.md)** | 64 | Bots, Delegates, Kanbanestrator |
+| **[Multi-Agent, Swarms &#38; Orchestration](groups/multi-agent-swarms-and-orchestration.md)** | 65 | Bots, Delegates, Kanbanestrator |
 | **[Notes, Learning &#38; Onboarding](groups/notes-learning-and-onboarding.md)** | 71 | Office, Understanding, Calendar |
 | **[Plans, Tasks, Skills &#38; MCP](groups/plans-tasks-skills-and-mcp.md)** | 34 | Goal X, Plan, Tasks |
 | **[Quotas, Limits &#38; Cost](groups/quotas-limits-and-cost.md)** | 51 | Usage, Usage, Pi Usage |
-| **[Remote Access &#38; Host Utilities](groups/remote-access-and-host-utilities.md)** | 52 | Notify, Pi Backups, Roam API |
+| **[Remote Access &#38; Host Utilities](groups/remote-access-and-host-utilities.md)** | 53 | Notify, Pi Backups, Roam API |
 | **[Sandboxes &#38; Machines](groups/sandboxes-and-machines.md)** | 36 | Tuist sandboxes, Boxery status, Hydra |
 | **[Search, Web &#38; Browsing](groups/search-web-and-browsing.md)** | 55 | Browser, 股票分析, Chrome |
 | **[Session Sidebar, Projects &#38; Naming](groups/session-sidebar-projects-and-naming.md)** | 81 | Drafts, Open project, Pi Sessions |
 | **[Telemetry, Speed &#38; Host Monitors](groups/telemetry-speed-and-host-monitors.md)** | 33 | Telemetry, Langfuse, Token Speed |
-| **[Themes &#38; Appearance](groups/themes-and-appearance.md)** | 64 | Themes, Afterlight, Aurora Glass |
+| **[Themes &#38; Appearance](groups/themes-and-appearance.md)** | 65 | Themes, Afterlight, Aurora Glass |
 | **[UI Layout, Input &#38; Accessibility](groups/ui-layout-input-and-accessibility.md)** | 58 | PowerToys, Version, Reader mode |
 | **[Voice, Dictation &#38; Media](groups/voice-dictation-and-media.md)** | 46 | Codex Audiogen, Pi Image Studio, Voice |
 
@@ -89,11 +89,14 @@ One plugin per repository. The stars belong to the whole repository.
 
 | Plugin | What it does | First seen |
 | --- | --- | --- |
+| **[Elanor Elements](https://github.com/rgbkrk/pi-plugins/tree/HEAD/plugins/elanor-suite)**<br>by rgbkrk<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=rgbkrk.elanor-suite&utm_source=github) (untested) | Adds a side pane that shows sample Elanor interface components and color tokens, with a switch between two visual styles. | 27 Dec |
+| **[Personal Lead (RoamBlocks)](https://github.com/lmy414/RoamBlocks/tree/HEAD/plugins/roamblocks-lead)**<br>by lmy414<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=dev.roamblocks.lead&utm_source=github) (untested) | Adds a side panel to mark one session as your lead assistant, return to it, and create its persona, preference, memory and project instructions. | 27 Dec |
 | **[ntfy](https://github.com/oddship/pi-roam-plugins/tree/HEAD/plugins/oddship.ntfy)**<br>by oddship<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=oddship.ntfy&utm_source=github) (untested) | Sends short phone notifications through ntfy topics when the agent finishes a task, needs input, or sends an approved one-line alert. | 27 Dec |
 | **[Provider Usage](https://github.com/chrisbyboston/pi-roam-plugins/tree/HEAD/plugins/provider-usage)**<br>by chrisbyboston<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=chrisbyboston.provider-usage&utm_source=github) (untested) | Shows remaining quotas, reset times and credits for signed-in model providers in a title bar chip, a pop-up window and an agent tool. | 27 Dec |
-| **[Shell](https://github.com/lmy414/RoamBlocks/tree/HEAD/plugins/roamblocks-shell)**<br>by lmy414<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=dev.roamblocks.shell&utm_source=github) (untested) | Rearranges the Pi Roam window into one top strip and a narrow left side bar holding New, Search, Inbox, Settings and the account. | 27 Dec |
+| **[Cursor](https://github.com/reluem/pi-roam-cursor)**<br>by reluem<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=reluem.cursor&utm_source=github) (untested) | Adds the models of your Cursor account, such as Grok, Composer, Claude and GPT, to Pi Roam using a Cursor API key. | 27 Dec |
 | **[Share via Tailscale](https://github.com/damnever/pi-roam-tailscale)**<br>by damnever<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=damnever.tailscale&utm_source=github) (untested) | Shares Pi Roam over HTTPS with devices on the owner's Tailscale network from settings, with a copyable address and a one-time sign-in QR code. | 27 Dec |
 | **[Device lock](https://github.com/asanchez75/pi-roam-lock-device-switcher)**<br>by asanchez75<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=adam.devicelock&utm_source=github) (untested) | Adds a device button to the new-session screen and blocks agent tool calls that would move work to another device. | 27 Dec |
+| **[Files host](https://github.com/umarahzamy/pi-roam-files)**<br>by umarahzamy<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=umarahzamy.files&utm_source=github) (untested) | Adds a menu to the Files pane header that lists the machines you may use and opens the chosen machine's home folder. | 27 Dec |
 | **[Chrome Sidebar](https://github.com/asanchez75/pi-roam-browser-sidebar/tree/HEAD/plugin)**<br>by asanchez75<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=sidebar.tabs&utm_source=github) (untested) | Shows Pi Roam in Chrome's side panel through a companion extension and lets the owner's sessions read and act in shared browser tabs. | 27 Dec |
 | **[Gangway](https://github.com/IsroilovA/gangway/tree/HEAD/packages/plugin)**<br>by IsroilovA<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=gangway.pi&utm_source=github) (untested) | Opens a Pi from any browser through a self-hosted hub, with guest sign-in, published pages, port forwards and remote computers. | 27 Dec |
 | **[Mailer](https://github.com/geronimi73/pi-roam-mailer)**<br>by geronimi73<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=geronimo.mailer&utm_source=github) (untested) | Gives agents an IMAP/SMTP mail account to read an inbox, save attachments and send mail to allowed recipients. | 27 Dec |
@@ -101,9 +104,6 @@ One plugin per repository. The stars belong to the whole repository.
 | **[Pager](https://github.com/IsroilovA/pi-roam-pager)**<br>by IsroilovA<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=aisroilov.pager&utm_source=github) (untested) | Sends browser push notifications to phones and computers when an agent finishes, fails, needs an answer or sends a message. | 27 Dec |
 | **[Copilot web search](https://github.com/a7744hsc/pi-roam-copilot-search)**<br>by a7744hsc<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=a7744hsc.copilot-search&utm_source=github) (untested) | Gives agents web search through a GitHub Copilot subscription and a tool that fetches public web pages as text. | 27 Dec |
 | **[Terminal enhancements](https://github.com/umarahzamy/pi-roam-terminal)**<br>by umarahzamy<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=umarahzamy.terminal&utm_source=github) (untested) | Adds font and appearance settings, a terminal list and keyboard handling to Pi Roam's built-in terminal, with a bundled Nerd Font. | 27 Dec |
-| **[Roam Agent Environment](https://github.com/zhouyunsheng31/roam/tree/HEAD/agent)**<br>by zhouyunsheng31<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=roam.environment&utm_source=github) (untested) | Adds Android/PRoot runtime facts from a local JSON file and the session ids to the agent's system prompt. | 27 Dec |
-| **[Feed](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/HEAD/plugins/pi-feed)**<br>by ram4-dev<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=ram4.feed&utm_source=github) (untested) | Collects posts from Bluesky, GitHub, Hugging Face, arXiv, Hacker News and blogs, and has a chosen model pick and summarise them. | 27 Dec |
-| **[Inline images](https://github.com/henriquebastos/pi-roam-plugins/tree/HEAD/plugins/inlineimages)**<br>by henriquebastos<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=henriquebastos.inlineimages&utm_source=github) (untested) | Shows local SVG, PNG, JPEG and WebP files inline in final assistant answers where the answer has an image path marker. | 27 Dec |
 
 ## How often we check
 
@@ -111,12 +111,12 @@ We look for new plugins every morning. How often we look again at one we know de
 
 | Checked | Which | Plugins |
 | --- | --- | ---: |
-| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 884 |
-| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 266 |
+| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 872 |
+| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 283 |
 | Every week | Changed in the last 2 months | 0 |
 | Every month | No change for longer than that, or archived by its author | 1 |
 
-An AI has read the code of 63 of them before we listed them, and reads it again when it changes. The page of each group says which. That is no guarantee.
+An AI has read the code of 68 of them before we listed them, and reads it again when it changes. The page of each group says which. That is no guarantee.
 
 **A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.**
 

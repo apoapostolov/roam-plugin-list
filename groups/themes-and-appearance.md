@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Themes &#38; Appearance
 
-[All groups](../README.md#all-plugins-by-group) · 64 plugins · 3 ready to try · last updated 27 December 2026, 22:44 UTC
+[All groups](../README.md#all-plugins-by-group) · 65 plugins · 3 ready to try · last updated 28 December 2026, 06:37 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -37,6 +37,7 @@
 | **[Paradev Facelift](https://github.com/Mayhopar/pi-roam-facelift)**<br>by Mayhopar<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.facelift&utm_source=github) (untested) | Paradev light and dark semantic tokens for Pi Roam. | 1 | 23 Dec | 27 Dec,<br>every 3 days |
 | **[Themes](https://github.com/luongnv89/pi-roam-plugins/tree/main/plugins/themes)**<br>by Luong NGUYEN<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=luongnv89.themes&utm_source=github) (untested) | Colour themes for Pi Roam (opencode, Aura, Omarchy, Synthwave '84, Zed, Neon Green), switched in your settings or the command menu, and your own made from any of them. | 1 | 22 Dec | 27 Dec,<br>every 3 days |
 | **[Theme &#38; Fonts](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-appearance)**<br>by Kevin (xingkaixin)<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=xingkaixin.appearance&utm_source=github) (untested) | GitHub Light and Dark with personal fonts for the interface, Markdown and code, and terminals. | 1 | 22 Dec | 27 Dec,<br>every 3 days |
+| **[Elanor Elements](https://github.com/rgbkrk/pi-plugins/tree/HEAD/plugins/elanor-suite)**<br>by rgbkrk<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=rgbkrk.elanor-suite&utm_source=github) (untested) | Adds a side pane that shows sample Elanor interface components and color tokens, with a switch between two visual styles.<br><sub>Code read by an AI on 28 Dec</sub> |  | 27 Dec | 28 Dec,<br>every day |
 | **[Hooty](https://github.com/openseek-x/Hooty/tree/HEAD/plugins/hooty-ui)**<br>by openseek-x<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=hooty.ui&utm_source=github) (untested) | Adds Hooty's look, risk approvals, file links and notifications. |  | 27 Dec | 27 Dec,<br>every day |
 | **[Focus](https://github.com/rolandkakonyi/pi-roam-themes/tree/main/layouts/focus)**<br>by Roland Kákonyi<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=rolandk.focus&utm_source=github) (untested) | A date-grouped session sidebar, compact conversation header and single-row composer for Coding. |  | 27 Dec | 27 Dec,<br>every day |
 | **[Roam Themes](https://github.com/ronsanzone/pi-roam-plugins/tree/main/plugins/themes)**<br>by Ron Sanzone<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=ronsanzone.themes&utm_source=github) (untested) | Themes and looks for Pi: a color theme for light and one for dark, tried on live and readable everywhere, and a look that reshapes Pi whatever the theme. |  | 27 Dec | 27 Dec,<br>every day |
