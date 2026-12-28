@@ -1,17 +1,17 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Multi-Agent, Swarms &#38; Orchestration
 
-[All groups](../README.md#all-plugins-by-group) · 65 plugins · last updated 28 December 2026, 06:37 UTC
+[All groups](../README.md#all-plugins-by-group) · 65 plugins · 1 ready to try · last updated 28 December 2026, 11:17 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
 | Plugin | What it does | Stars | Changed | Checked |
 | --- | --- | ---: | --- | --- |
+| **[Session graph](https://github.com/Mayhopar/i-need-to-pi/tree/main/graph)**<br>by Mayhopar<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.graph&utm_source=github)** | Shows what Pi did in a chat as a graph: every step is a card. | 27 | 25 Dec | 27 Dec,<br>every day |
 | **[Bots](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/bots)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.bots&utm_source=github) (untested) | Agents you tag with &#64; in any chat. They read along and answer like anybody else there. | 454 | 25 Dec | 27 Dec,<br>every day |
 | **[Delegates](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/delegates)**<br>by David Gasquez<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=david.delegates&utm_source=github) (untested) | Start and follow tasks in native Coding sessions from the roam CLI and paired clients. | 63 | 26 Dec | 27 Dec,<br>every day |
 | **[Kanbanestrator](https://github.com/mitsuhiko/pi-kanban-orchestrator)**<br>by Armin Ronacher<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=mitsuhiko.kanbanestrator&utm_source=github) (untested) | Run a project from its Kanban board, people and agents together: every started card gets an agent in a git worktree of its own, and landing the card merges the work and cleans up. | 51 | 26 Dec | 27 Dec,<br>every day |
 | **[Pi Office](https://github.com/forge-z/pi-roam-apps/tree/main/plugins/office)**<br>by forge-z<br>Can’t be tried here | Inspect session Office attachments and create validated copies locally. Requires pi.harness, pi.environments. | 30 | 26 Dec | 27 Dec,<br>every day |
-| **[Agent Graph](https://github.com/Mayhopar/i-need-to-pi/tree/main/graph)**<br>by Mayhopar<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.graph&utm_source=github) (untested) | A live map of what every agent is doing: projects, sessions, turns, tool calls and subagents. | 27 | 25 Dec | 27 Dec,<br>every day |
 | **[Pipeline](https://github.com/Mayhopar/i-need-to-pi/tree/main/pipeline)**<br>by Mayhopar<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.pipeline&utm_source=github) (untested) | What a pipeline run is doing, right of the chat: its agents, its tasks, its worktrees and what is unmerged. | 27 | 25 Dec | 27 Dec,<br>every day |
 | **[Swarm](https://github.com/thelaggingway/pi-roam-plugins/tree/main/swarm)**<br>by Yash Jain<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=swarm&utm_source=github) (untested) | Coordinate independent worker threads with a Pi or ACP lead in Swarm Spaces. Requires Ascend and model access. Optional InstaBox VMs can incur charges. | 20 | 27 Dec | 27 Dec,<br>every day |
 | **[Council](https://github.com/thelaggingway/pi-roam-plugins/tree/main/council)**<br>by Yash Jain<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=council&utm_source=github) (untested) | Ask read-only advisors to compare answers before a chair summarizes them. Requires Ascend and model access. | 20 | 27 Dec | 27 Dec,<br>every day |

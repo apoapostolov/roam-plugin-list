@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Telemetry, Speed &#38; Host Monitors
 
-[All groups](../README.md#all-plugins-by-group) · 33 plugins · last updated 28 December 2026, 06:37 UTC
+[All groups](../README.md#all-plugins-by-group) · 33 plugins · last updated 28 December 2026, 11:17 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -29,7 +29,7 @@
 | **[Server Pulse](https://github.com/moor84/pi-roam-server-pulse)**<br>by Mikhail Medvedev<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.server-pulse&utm_source=github) (untested) | Owner-only Linux host ticker and Pi Roam health in the composer footer, with 24 hours of local resource history. |  | 24 Dec | 27 Dec,<br>every 3 days |
 | **[OpenTelemetry metrics](https://github.com/drewinglis/pi-roam-otel)**<br>by Drew Inglis<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=drewinglis.otel&utm_source=github) (untested) | Exports the agents' token usage, cost, tool calls and runs as OpenTelemetry metrics, to Prometheus or a collector. |  | 24 Dec | 27 Dec,<br>every 3 days |
 | **[HQ](https://github.com/monk3yd/pi-roam-hq)**<br>by Juan Gajardo<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=monk3yd.hq&utm_source=github) (untested) | Command center dashboard to visualize, control, configure, and loop across Pi Roam plugins (Tasks, Routines, Feed, Calendar, and pinned Things). |  | 24 Dec | 27 Dec,<br>every 3 days |
-| **[Tokens per second](https://github.com/vantuh/pi-roam-plugins/tree/main/speed)**<br>by Ivan<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=vantuh.speed&utm_source=github) (untested) | Shows the output speed of a conversation's last answer in the composer's footer: 42 tok/s. |  | 23 Dec | 27 Dec,<br>every 3 days |
+| **[Tokens per second](https://github.com/vantuh/pi-roam-plugins/tree/main/speed)**<br>by Ivan<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=vantuh.speed&utm_source=github) (untested) | Shows the output speed of a conversation's last answer in the composer's footer: 42 tok/s. |  | 23 Dec | 27 Dec,<br>every day |
 | **[Pi Roam Tap](https://github.com/AllenReder/pi-roam-tap)**<br>by Wenyou Yi<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=allen.roamtap&utm_source=github) (untested) | Opt-in local model request traces for cache and context debugging. No proxy or network exporter. |  | 23 Dec | 27 Dec,<br>every 3 days |
 | **[Pi Token Gauge](https://github.com/mikeyobrien/pi-token-gauge)**<br>by Mikey O'Brien<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=mikeyobrien.tokengauge&utm_source=github) (untested) | See estimated live decode speed and observed output tokens per second in the session composer. Requires pi.sessions, pi.transcript. |  | 23 Dec | 27 Dec,<br>every 3 days |
 | **[Token Speedometer](https://github.com/prinpal/pi-roam-speedometer)**<br>by Red Wood<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=prinpal.speedometer&utm_source=github) (untested) | Shows how fast AI answers are generated: the exact tokens-per-second rate under each finished reply, and a live estimate in the composer while it streams. Requires pi.sessions, pi.transcript. |  | 23 Dec | 27 Dec,<br>every 3 days |

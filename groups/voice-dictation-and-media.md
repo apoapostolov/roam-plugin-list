@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Voice, Dictation &#38; Media
 
-[All groups](../README.md#all-plugins-by-group) · 46 plugins · last updated 28 December 2026, 06:37 UTC
+[All groups](../README.md#all-plugins-by-group) · 46 plugins · last updated 28 December 2026, 11:17 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -46,7 +46,7 @@
 | **[Video Transcripts](https://github.com/crpier/pi-roam-plugins/tree/main/transcripts)**<br>by Cristian Piersinaru<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=raccoon.transcripts&utm_source=github) (untested) | Cached public video transcripts with timestamped segments via Supadata auto mode. |  | 24 Dec | 27 Dec,<br>every day |
 | **[Images](https://github.com/mharris717/pi-roam-plugins/tree/HEAD/plugins/images)**<br>by mharris717<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=rcarmo.images&utm_source=github) (untested) | An image gallery with comparison, touch-up and processing tools. |  | 24 Dec | 27 Dec,<br>every 3 days |
 | **[Pi Roam Voice](https://github.com/Eirote/pi-roam-home-assistant-voice/tree/HEAD/pi-plugin)**<br>by Eirote<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=eirote.voice&utm_source=github) (untested) | Sends signed-in voice turns, such as from Home Assistant, to one assistant session. |  | 23 Dec | 27 Dec,<br>every 3 days |
-| **[Dictation](https://github.com/vantuh/pi-roam-plugins/tree/main/dictation)**<br>by Ivan<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=vantuh.dictation&utm_source=github) (untested) | A mic beside Send: the browser records, and this machine transcribes with transcribe-cpp (a Handy whisper or parakeet GGUF on Metal). No audio leaves the machine. |  | 23 Dec | 27 Dec,<br>every 3 days |
+| **[Dictation](https://github.com/vantuh/pi-roam-plugins/tree/main/dictation)**<br>by Ivan<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=vantuh.dictation&utm_source=github) (untested) | A mic beside Send: the browser records, and this machine transcribes with transcribe-cpp (a Handy whisper or parakeet GGUF on Metal). No audio leaves the machine. |  | 23 Dec | 27 Dec,<br>every day |
 | **[Voice dictation](https://github.com/maurimura/pi-roam-extras/tree/main/plugins/dictation)**<br>by maurimura<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=m.dictation&utm_source=github) (untested) | For Pi owners: dictate into the message box. The recording goes to the Pi's own machine for transcription with Whisper. |  | 23 Dec | 27 Dec,<br>every 3 days |
 | **[Speak to Window](https://github.com/Kadomis/pi-roam-speak-to-window)**<br>by Syzygy<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=syzygy.speak-to-window&utm_source=github) (untested) | A microphone button in the composer that starts Gemini's Speak to Window dictation on this Mac, typing what you say straight into the message field. |  | 23 Dec | 27 Dec,<br>every 3 days |
 | **[Pi Roam Dictation](https://github.com/Firerer/pi-roam-dictation)**<br>by Di<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=roamdictation.local&utm_source=github) (untested) | Dictate into the Pi Roam composer using local Qwen3 ASR, with microphone input level and a spinner while the Pi server transcribes. |  | 22 Dec | 27 Dec,<br>every 3 days |

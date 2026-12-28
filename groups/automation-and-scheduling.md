@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Automation &#38; Scheduling
 
-[All groups](../README.md#all-plugins-by-group) · 36 plugins · 1 ready to try · last updated 28 December 2026, 06:37 UTC
+[All groups](../README.md#all-plugins-by-group) · 36 plugins · 1 ready to try · last updated 28 December 2026, 11:17 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -33,7 +33,7 @@
 | **[Scheduler](https://github.com/crpier/pi-roam-plugins/tree/main/scheduler)**<br>by Cristian Piersinaru<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=crpier.scheduler&utm_source=github) (untested) | Schedule one-off and recurring prompts in existing or new sessions. |  | 26 Dec | 27 Dec,<br>every day |
 | **[Automations](https://github.com/irfansofyana/my-pi-roam/tree/HEAD/plugins/automations)**<br>by irfansofyana<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=automations%40irfansofyana&utm_source=github) (untested) | Runs saved prompts on a schedule or webhook, with run history. |  | 26 Dec | 27 Dec,<br>every day |
 | **[Automations](https://github.com/michaelchiche/pi-roam-plugins/tree/main/plugins/automations)**<br>by Michael Chiche<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=satochiche.automations&utm_source=github) (untested) | Schedule routines and run multi-step workflows in Pi Roam sessions. |  | 25 Dec | 27 Dec,<br>every day |
-| **[Roam Tasks](https://github.com/larrying/pi-roam/tree/main/plugin)**<br>by larrying<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=roam.task&utm_source=github) (untested) | External HTTP API: turns development tasks into Pi Roam sessions and agent runs, with queueing, webhooks, structured results and an owner board. Requires pi.sessions, pi.harness, pi.coding. |  | 25 Dec | 27 Dec,<br>every day |
+| **[Roam Tasks](https://github.com/larrying/pi-roam/tree/main/plugin)**<br>by larrying<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=roam.task&utm_source=github) (untested) | External HTTP API: turns development tasks into Pi Roam sessions and agent runs, with queueing, webhooks, structured results and an owner board. Requires pi.sessions, pi.harness, pi.coding. |  | 25 Dec | 27 Dec,<br>every 3 days |
 | **[Schedules](https://github.com/AngelGarzaDev/Pirome/tree/HEAD/plugins/schedules)**<br>by AngelGarzaDev<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pirome.schedules&utm_source=github) (untested) | Sends one-time, interval or cron prompts to a session's agent. |  | 25 Dec | 27 Dec,<br>every day |
 | **[Scheduler](https://github.com/oddship/pi-roam-plugins/tree/main/plugins/oddship.scheduler)**<br>by oddship<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=oddship.scheduler&utm_source=github) (untested) | Calendar schedules, reminders and conditional checks for Pi Roam sessions. |  | 24 Dec | 27 Dec,<br>every day |
 | **[Scheduler](https://github.com/madearga/pikuka-plugins/tree/main/plugins/scheduler)**<br>by madearga<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pikuka.scheduler&utm_source=github) (untested) | One-shot alarms bound to a session: schedule a wake-up message, list and cancel alarms; the alarm fires into its conversation at the due time. |  | 24 Dec | 27 Dec,<br>every day |

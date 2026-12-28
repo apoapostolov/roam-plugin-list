@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Messaging &#38; Collaboration
 
-[All groups](../README.md#all-plugins-by-group) · 69 plugins · 3 ready to try · last updated 28 December 2026, 06:37 UTC
+[All groups](../README.md#all-plugins-by-group) · 69 plugins · 3 ready to try · last updated 28 December 2026, 11:17 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -60,7 +60,7 @@
 | **[Needs Me](https://github.com/btcjon/pi-roam-plugins/tree/main/plugins/needs-me)**<br>by J<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=btcjon.needs-me&utm_source=github) (untested) | The Inbox as one feed: every request waiting for you shows as a full card you can answer in place, with a History tab of what was settled. |  | 25 Dec | 27 Dec,<br>every day |
 | **[Interactive choices](https://github.com/michaelchiche/pi-roam-plugins/tree/main/plugins/satochiche-ask)**<br>by Michael Chiche<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=satochiche.ask&utm_source=github) (untested) | Choose one or more options, compare images, see a recommendation, add context or ask for alternatives. |  | 25 Dec | 27 Dec,<br>every day |
 | **[Google Workspace MCP](https://github.com/rtpm/pi-roam-google-workspace-mcp)**<br>by Robert<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=workspace.google&utm_source=github) (untested) | Signs Pi in to Google's remote MCP servers with your own Google OAuth client, kept in Pi Secrets. |  | 25 Dec | 27 Dec,<br>every day |
-| **[Ask](https://github.com/FasalZein/pi-roam-arc/tree/main/ask)**<br>by FasalZein<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=tothemoon.ask&utm_source=github) (untested) | Pi asks you in a form: one or several questions, your own words, notes, and a look back before you send. |  | 25 Dec | 27 Dec,<br>every day |
+| **[Ask](https://github.com/FasalZein/pi-roam-arc/tree/main/ask)**<br>by FasalZein<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=tothemoon.ask&utm_source=github) (untested) | Pi asks you in a form: one or several questions, your own words, notes, and a look back before you send. |  | 25 Dec | 27 Dec,<br>every 3 days |
 | **[Discord](https://github.com/janbam/pi-roam-discord)**<br>by janbam<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=badlogic.discord%40janbam&utm_source=github) (untested) | A fork of the Discord plugin that only reads and searches, and asks before posting. |  | 24 Dec | 27 Dec,<br>every 3 days |
 | **[Capture notifications](https://github.com/crpier/pi-roam-plugins/tree/main/health-connect/alerts/plugin)**<br>by Cristian Piersinaru<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=raccoon.alerts&utm_source=github) (untested) | Owner-only incident inbox and active alerts. No model or transcript access. |  | 24 Dec | 27 Dec,<br>every day |
 | **[Chat of hc](https://github.com/ryg40/tenant-pi-roam-core/tree/portable-core/plugins-local/hc-chat)**<br>by ryg40<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=tenant.hc-chat&utm_source=github) (untested) | The chat of each hc agent, live, with answers and messages from its owner |  | 24 Dec | 27 Dec,<br>every 3 days |
