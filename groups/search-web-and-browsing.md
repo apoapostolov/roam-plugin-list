@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Search, Web &#38; Browsing
 
-[All groups](../README.md#all-plugins-by-group) · 66 plugins · last updated 28 December 2026, 12:52 UTC
+[All groups](../README.md#all-plugins-by-group) · 66 plugins · last updated 28 December 2026, 13:16 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -60,7 +60,7 @@
 | **[Free Search](https://github.com/DDDMUC/any-free-search)**<br>by 暮迟<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.free-search&utm_source=github) (untested) | Multi-engine web search, fetch, academic lookup, and diagnostics ported from dsh-free-search with settings and session panel UI. |  | 26 Dec | 28 Dec,<br>every day |
 | **[Web Search](https://github.com/Eldadkro/roam-web-search)**<br>by Eldad Kronfeld<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=eldad.web-search&utm_source=github) (untested) | Search the web, read pages and check claims using Pi Web Access. |  | 25 Dec | 28 Dec,<br>every day |
 | **[DeepSeek Web](https://github.com/geronimi73/pi-roam-ds-tools)**<br>by Geronimo<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=geronimo.deepseek-web&utm_source=github) (untested) | Lets agents search the web and read web pages, through DeepSeek's API. |  | 25 Dec | 28 Dec,<br>every day |
-| **[Weather locations](https://github.com/Eirote/pi-roam-weather)**<br>by Eirote<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=eirote.weather&utm_source=github) (untested) | On-demand local forecasts from MET Norway for shared or private locations. |  | 25 Dec | 28 Dec,<br>every day |
+| **[Weather locations](https://github.com/Eirote/pi-roam-weather)**<br>by Eirote<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=eirote.weather&utm_source=github) (untested) | On-demand local forecasts from MET Norway for shared or private locations. |  | 25 Dec | 28 Dec,<br>every 3 days |
 | **[Web tools](https://github.com/irfansofyana/my-pi-roam/tree/main/plugins/web-tools)**<br>by Irfan Sofyana Putra<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=web-tools&utm_source=github) (untested) | Web search and page fetch for the agents, through Tavily and Exa. |  | 25 Dec | 28 Dec,<br>every day |
 | **[Reader](https://github.com/oddship/pi-roam-plugins/tree/main/plugins/oddship.reader)**<br>by oddship<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=oddship.reader&utm_source=github) (untested) | Follow RSS and Atom feeds in a shared reading inbox. |  | 24 Dec | 28 Dec,<br>every day |
 | **[Signed-in Browser](https://github.com/crpier/pi-roam-plugins/tree/main/browser/plugin)**<br>by Cristian Piersinaru<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=raccoon.browser&utm_source=github) (untested) | Read signed-in pages and manage shopping carts on request. |  | 24 Dec | 28 Dec,<br>every day |

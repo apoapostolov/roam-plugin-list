@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Cloud &#38; Subscription Providers
 
-[All groups](../README.md#all-plugins-by-group) · 51 plugins · last updated 28 December 2026, 12:52 UTC
+[All groups](../README.md#all-plugins-by-group) · 51 plugins · last updated 28 December 2026, 13:16 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -52,7 +52,7 @@
 | **[Test backend](https://github.com/PedroKlein/pi-roam-plugins/tree/main/testing/gateway-backend)**<br>by PedroKlein<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pedroklein.test-backend&utm_source=github) (untested) | A model provider for the gateway's tests: an OpenAI-style endpoint at an address each test gives. |  | 26 Dec | 28 Dec,<br>every day |
 | **[Neuralwatt](https://github.com/jonathan-s/pi-roam-neuralwatt)**<br>by Jonathan Sundqvist<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=meridian.neuralwatt&utm_source=github) (untested) | Neuralwatt models for Pi Roam: model sync, energy and billed cost in the composer footer, details on click |  | 25 Dec | 28 Dec,<br>every day |
 | **[NaN provider](https://github.com/gtrabanco/pi-roam-nan-harness)**<br>by Gabriel Trabanco<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=gtrabanco.nan&utm_source=github) (untested) | NaN Builders (api.nan.builders) as a Pi Roam model provider: its catalog with measured facts and its image models. Requires pi.transcript, pi.files, pi.sessions, pi.environments, pi.coding. |  | 25 Dec | 28 Dec,<br>every day |
-| **[Antigravity ACP](https://github.com/jellli/antigravity.acp)**<br>by jili<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=antigravity.acp&utm_source=github) (untested) | Use Google Antigravity CLI (agy acp) natively inside Pi Roam's Model Picker and Sessions with persistent ACP sessions, in-app Google sign-in, proxy support, and owner-only guardrails. |  | 25 Dec | 28 Dec,<br>every day |
+| **[Antigravity ACP](https://github.com/jellli/antigravity.acp)**<br>by jili<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=antigravity.acp&utm_source=github) (untested) | Use Google Antigravity CLI (agy acp) natively inside Pi Roam's Model Picker and Sessions with persistent ACP sessions, in-app Google sign-in, proxy support, and owner-only guardrails. |  | 25 Dec | 28 Dec,<br>every 3 days |
 | **[Requesty](https://github.com/narkaTee/pi-roam-requesty)**<br>by Jan Ullrich<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=narka.requesty&utm_source=github) (untested) | A Requesty model provider for Pi Roam. |  | 24 Dec | 27 Dec,<br>every 3 days |
 | **[QwenWork Connect](https://github.com/M12REDX/pi-qwenwork-connect)**<br>by Jerry Kong<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=qwenwork.connect&utm_source=github) (untested) | 千问办公（QwenWork）模型提供方：国内版与国际版，浏览器/PAT 登录、动态模型目录、多协议直连、账号额度与身份切换。 |  | 24 Dec | 27 Dec,<br>every 3 days |
 | **[Kiro ACP](https://github.com/vantuh/pi-roam-plugins/tree/main/kiro-acp)**<br>by Ivan<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=vantuh.kiro-acp&utm_source=github) (untested) | Kiro's models as a model provider, driven over \`kiro-cli acp\` on this machine by the local pi-kiro-acp package: Kiro sees the session's own tools, never its built-ins, and keeps its own sign-in. |  | 23 Dec | 28 Dec,<br>every day |

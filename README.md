@@ -3,7 +3,7 @@
 
 Every plugin we know for Pi Roam, the app for working with the AI agent Pi. Look through them here, or [search and try them in your browser](https://roam-plugins.opendev.page/?utm_source=github) without installing anything.
 
-**1,388 plugins · 47 tested and ready to try · last updated 28 December 2026, 12:52 UTC**
+**1,388 plugins · 52 tested and ready to try · last updated 28 December 2026, 13:16 UTC**
 
 ## Ready to try
 
@@ -43,16 +43,21 @@ These open in your browser with a short tour, with AI and without an account.
 | **[Inline widgets](https://github.com/crpier/dotfiles/tree/main/pi-roam-plugins/inline-widgets)**<br>by Cristian Piersinaru<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=crpier.inline-widgets&utm_source=github)** | Pi draws small working pages right in its answer. | 3 |
 | **[Artifacts](https://github.com/EstebanForge/pi-roam-plugins/tree/main/plugins/artifacts)**<br>by EstebanForge<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=estebanforge.artifacts&utm_source=github)** | Pi puts pages, pictures and links it makes in a pane beside the chat. | 2 |
 | **[Mochi](https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-mochi)**<br>by Ying Xiang<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=geminixiang.mochi&utm_source=github)** | A soft, round look for Roam, in light and dark, with a list of what you asked. | 1 |
+| **[Soft UI](https://github.com/Lightbridge-KS/pi-soft-ui)**<br>by Kittipos Sirivongrungson<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=kittipos.soft-ui&utm_source=github)** | A softer look for Roam, with a simpler way to choose the model. | 1 |
 | **[Questions](https://github.com/sudoish/pi-ask)**<br>by Thiago Pacheco<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=sudoish.ask&utm_source=github)** | Pi asks you with buttons to tap, instead of a long list to answer. | 1 |
+| **[Classic themes](https://github.com/sudoish/pi-themes)**<br>by Thiago Pacheco<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=sudoish.themes&utm_source=github)** | Four dark color themes, such as Dracula and Gruvbox, chosen in your settings. | 1 |
 | **[Live answers](https://github.com/xingkaixin/pi-roam-plugins/tree/main/pi-roam-intelligent-ui)**<br>by Kevin (xingkaixin)<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=xingkaixin.intelligent-ui&utm_source=github)** | Pi answers with charts, checklists and small calculators you can use. | 1 |
 | **[Session tree](https://github.com/Alexander01998/pi-roam-tree)**<br>by Alexander01998<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.session-tree&utm_source=github)** | Go back to any point of a chat and try another way from there. |  |
 | **[Studio](https://github.com/unreallucas/pi-roam-plugins/tree/main/packages/studio)**<br>by unreallucas<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=tung.studio&utm_source=github)** | A calmer look for Roam, with a small creature for every chat. |  |
+| **[Shared plan](https://github.com/PedroKlein/pi-roam-plugins/tree/main/plugins/plan)**<br>by pKlein<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pedroklein.plan&utm_source=github)** | A plan Pi keeps while it works, with steps that wait for you. |  |
 | **[Inline images](https://github.com/henriquebastos/pi-roam-plugins/tree/main/plugins/inlineimages)**<br>by henriquebastos<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=henriquebastos.inlineimages&utm_source=github)** | Shows pictures Pi makes right inside its answer. |  |
 | **[Mood](https://github.com/pasky/pi-roam-plugins/tree/main/plugins/mood)**<br>by pasky<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pasky.mood&utm_source=github)** | Pi puts its mood into its answers as an emoji, and the latest one stays under the message box. |  |
 | **[Theme Manager](https://github.com/domvox/pi-roam-theme-manager)**<br>by domvox<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.prism&utm_source=github)** | Try 24 themes, see them on the whole page, and change their colors. |  |
+| **[Follow-up](https://github.com/michaelchiche/pi-roam-plugins/tree/main/plugins/followup)**<br>by Michael Chiche<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=satochiche.followup&utm_source=github)** | Keep one next step for each chat, and put it off until tomorrow. |  |
 | **[Table actions](https://github.com/kostasxyz/pi-roam-table-actions)**<br>by Kostas X<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=skapator.tables&utm_source=github)** | Opens a table from an answer large, copies it or saves it as a file. |  |
 | **[To-do](https://github.com/damtzi/pi-roam-todo)**<br>by Damian Tziamtzis<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=damitzi.todo&utm_source=github)** | Your own to-do list, in the menu beside your chats. A note can start a chat with Pi. |  |
 | **[Message actions](https://github.com/btcjon/pi-roam-plugins/tree/main/plugins/message-actions)**<br>by J<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=btcjon.message-actions&utm_source=github)** | A small bar on every message: react, reply, pin, copy or hear it. |  |
+| **[Selection bar](https://github.com/btcjon/pi-roam-plugins/tree/main/plugins/selection-bar)**<br>by J<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=btcjon.selection-bar&utm_source=github)** | Select words in an answer and ask Pi about just those. |  |
 | **[Aurora Glass](https://github.com/bestdonger/pi-roam-aurora-glass)**<br>by 张伟东<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=bestdonger.aurora-glass&utm_source=github)** | Makes Roam look like frosted glass over soft colours. |  |
 | **[Model viewer](https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/model-viewer)**<br>by LJimmy9<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=jl.model-viewer&utm_source=github)** | Opens 3D models beside the chat, to turn and look at from all sides. |  |
 | **[Send modes](https://github.com/vantuh/pi-roam-plugins/tree/main/send-modes)**<br>by Ivan<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=vantuh.send-modes&utm_source=github)** | While Pi works, choose if your message steers it, waits or stops it. |  |
@@ -71,7 +76,7 @@ These open in your browser with a short tour, with AI and without an account.
 | **[Editors, Terminals &#38; Dev Tools](groups/editors-terminals-and-dev-tools.md)** | 79 | Webterm, Lusor Phone Use, PCC |
 | **[Fun &#38; Games](groups/fun-and-games.md)** | 9 | Game lab, Arcade GameLab, Battle |
 | **[Git, PRs &#38; Code Review](groups/git-prs-and-code-review.md)** | 73 | GitHub Watch, Gitea Tracker, Auto-commit |
-| **[Inbox, Boards &#38; Notifications](groups/inbox-boards-and-notifications.md)** | 35 | Threads, To-do, Ascend |
+| **[Inbox, Boards &#38; Notifications](groups/inbox-boards-and-notifications.md)** | 35 | Threads, Follow-up, To-do |
 | **[Inline Widgets, Visuals &#38; Canvas](groups/inline-widgets-visuals-and-canvas.md)** | 32 | Cards, GenUI, Visuals |
 | **[Local Models, Routers &#38; Model Pickers](groups/local-models-routers-and-model-pickers.md)** | 53 | Mood, Aperture, Model Picker |
 | **[Messaging &#38; Collaboration](groups/messaging-and-collaboration.md)** | 68 | Ask, Questions, Inbox and Content |
@@ -136,8 +141,8 @@ We look for new plugins every morning. How often we look again at one we know de
 
 | Checked | Which | Plugins |
 | --- | --- | ---: |
-| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 1,108 |
-| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 277 |
+| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 1,106 |
+| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 279 |
 | Every week | Changed in the last 2 months | 0 |
 | Every month | No change for longer than that, or archived by its author | 1 |
 

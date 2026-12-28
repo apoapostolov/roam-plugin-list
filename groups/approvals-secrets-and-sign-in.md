@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Approvals, Secrets &#38; Sign-in
 
-[All groups](../README.md#all-plugins-by-group) · 61 plugins · 1 ready to try · last updated 28 December 2026, 12:52 UTC
+[All groups](../README.md#all-plugins-by-group) · 61 plugins · 1 ready to try · last updated 28 December 2026, 13:16 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -14,7 +14,7 @@
 | **[Logins](https://github.com/forge-z/pi-roam-apps/tree/main/plugins/logins)**<br>by forge-z<br>Can’t be tried here | Owner-only website logins backed by Pi Secrets. Requires pi.secrets. | 34 | 28 Dec | 28 Dec,<br>every day |
 | **[Guardrails](https://github.com/thelaggingway/pi-roam-plugins/tree/main/guardrails)**<br>by Yash Jain<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=guardrails&utm_source=github) (untested) | Opt into per-thread rules that allow, deny or ask before tool calls. A parent can lock policies for workers. | 20 | 27 Dec | 28 Dec,<br>every day |
 | **[Connections](https://github.com/matthias/pi-roam-connections)**<br>by Matthias<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=wizards.connections&utm_source=github) (untested) | Connects services such as Gmail, Google Drive, Calendar and Docs, so Pi's agents can work with your mail, files and events. | 14 | 28 Dec | 28 Dec,<br>every day |
-| **[Sandbox gateway](https://github.com/rcarmo/pi-roam-sandbox/tree/main/sandbox)**<br>by Rui Carmo<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=rcarmo.sandbox&utm_source=github) (untested) | Sign the sandbox operator in through its local gateway. | 11 | 25 Dec | 28 Dec,<br>every day |
+| **[Sandbox gateway](https://github.com/rcarmo/pi-roam-sandbox/tree/main/sandbox)**<br>by Rui Carmo<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=rcarmo.sandbox&utm_source=github) (untested) | Sign the sandbox operator in through its local gateway. | 11 | 25 Dec | 28 Dec,<br>every 3 days |
 | **[Authentik Edge Sign-In](https://github.com/jomcgi-org/homelab/tree/main/projects/roam/plugins/homelab-edgeauth)**<br>by jomcgi-org<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=homelab.edgeauth&utm_source=github) (untested) | Signs browsers in from Envoy Gateway Authentik headers and advertises the Pi's public hostname. | 10 | 25 Dec | 27 Dec,<br>every 3 days |
 | **[Secret requests](https://github.com/jan-bures/pi-roam-plugins/tree/main/secrets/plugin)**<br>by Jan Bureš<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.secrets&utm_source=github) (untested) | Agents ask for API keys, tokens and passwords in a private card. Values stay out of chat and go to owner-only files for 24 hours. | 5 | 22 Dec | 28 Dec,<br>every day |
 | **[Pi Permissions](https://github.com/thurstonsand/pi-permissions)**<br>by thurstonsand<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=thurstonsand.permissions&utm_source=github) (untested) | Apply Pi permission hooks to tool calls and ask for approval in the session or Inbox. | 3 | 28 Dec | 28 Dec,<br>every day |

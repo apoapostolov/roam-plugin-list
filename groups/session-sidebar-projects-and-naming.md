@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Session Sidebar, Projects &#38; Naming
 
-[All groups](../README.md#all-plugins-by-group) · 115 plugins · 1 ready to try · last updated 28 December 2026, 12:52 UTC
+[All groups](../README.md#all-plugins-by-group) · 115 plugins · 1 ready to try · last updated 28 December 2026, 13:16 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
