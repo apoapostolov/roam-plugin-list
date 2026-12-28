@@ -3,7 +3,7 @@
 
 Every plugin we know for Pi Roam, the app for working with the AI agent Pi. Look through them here, or [search and try them in your browser](https://roam-plugins.opendev.page/?utm_source=github) without installing anything.
 
-**1,158 plugins · 37 tested and ready to try · last updated 28 December 2026, 11:17 UTC**
+**1,158 plugins · 40 tested and ready to try · last updated 28 December 2026, 11:56 UTC**
 
 ## Ready to try
 
@@ -32,10 +32,13 @@ These open in your browser with a short tour, with AI and without an account.
 | **[Approvals](https://github.com/badlogic/pi-roam-approvals)**<br>by Mario Zechner<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=badlogic.approvals&utm_source=github)** | Pi asks you before it runs a command your rules do not allow. | 9 |
 | **[Afterlight](https://github.com/omarjmh/afterlight)**<br>by omarjmh<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=afterlight.answers&utm_source=github)** | Explains with a small moving picture you can drag, right in the answer. | 9 |
 | **[Annotations](https://github.com/rolandkakonyi/pi-roam-annotations)**<br>by Roland Kákonyi<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=rolandk.quote&utm_source=github)** | Select words in an answer, comment on them, and send all comments at once. | 7 |
+| **[Session details](https://github.com/jan-bures/pi-roam-plugins/tree/main/details/plugin)**<br>by Jan Bureš<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.details&utm_source=github)** | A card that shows where a chat’s files are, what changed in them and how full Pi’s memory is. | 5 |
 | **[Side chats](https://github.com/jan-bures/pi-roam-plugins/tree/main/side-chat/plugin)**<br>by Jan Bureš<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.side-chat&utm_source=github)** | Ask something on the side. It knows your chat, and your chat never sees it. | 5 |
+| **[Fonts](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/fonts)**<br>by narumiruna<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=narumiruna.fonts&utm_source=github)** | Choose your own fonts for Roam, the chat and code, from those on your device. | 3 |
 | **[Idea Picker](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/idea-picker)**<br>by なるみ<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=narumiruna.idea-picker&utm_source=github)** | Pi lays out ideas as cards with a score, and you pick. | 3 |
 | **[Visuals](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-visuals)**<br>by Ramiro Carnicer Souble<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=ram4.visuals&utm_source=github)** | Pi answers with a chart, a flow or a comparison drawn in the chat. | 3 |
 | **[Meal plan](https://github.com/anulman/pippi/tree/main/examples/meal-plan)**<br>by Aidan Nulman<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=meal.plan&utm_source=github)** | A week of dinners and one shopping list, for you and Pi together. | 3 |
+| **[Workbench](https://github.com/Excoriate/pi-roam-workbench)**<br>by Alex<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=stdlib.workbench&utm_source=github)** | Turns an answer with a sequence diagram into a walk, step by step. You can guess first. | 3 |
 | **[Inline widgets](https://github.com/crpier/dotfiles/tree/main/pi-roam-plugins/inline-widgets)**<br>by Cristian Piersinaru<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=crpier.inline-widgets&utm_source=github)** | Pi draws small working pages right in its answer. | 3 |
 | **[Checklist](https://github.com/utsengar/pi-roam-checklist/tree/HEAD/plugins/checklist)**<br>by utsengar<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=checklist&utm_source=github)** | A short to-do list in the chat that Pi keeps up to date while it works. | 2 |
 | **[Mochi](https://github.com/geminixiang/pi-roam-plugins/tree/main/plugins/pi-roam-mochi)**<br>by Ying Xiang<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=geminixiang.mochi&utm_source=github)** | A soft, round look for Roam, in light and dark, with a list of what you asked. | 1 |
@@ -57,7 +60,7 @@ These open in your browser with a short tour, with AI and without an account.
 | **[Automation &#38; Scheduling](groups/automation-and-scheduling.md)** | 36 | Automation, Routines, Scheduler |
 | **[Chat Editing, Branching &#38; Quotes](groups/chat-editing-branching-and-quotes.md)** | 47 | Annotations, Side chats, Idea Picker |
 | **[Cloud &#38; Subscription Providers](groups/cloud-and-subscription-providers.md)** | 39 | Howaboua Google, Antigravity, Antigravity |
-| **[Context, Compaction &#38; Memory](groups/context-compaction-and-memory.md)** | 44 | Agent Capsule, Thread Memory, Auto-Continue |
+| **[Context, Compaction &#38; Memory](groups/context-compaction-and-memory.md)** | 44 | Session details, Agent Capsule, Thread Memory |
 | **[Editors, Terminals &#38; Dev Tools](groups/editors-terminals-and-dev-tools.md)** | 68 | Webterm, Lusor Phone Use, PCC |
 | **[Fun &#38; Games](groups/fun-and-games.md)** | 8 | Game lab, Arcade GameLab, Battle |
 | **[Git, PRs &#38; Code Review](groups/git-prs-and-code-review.md)** | 55 | GitHub Watch, GitHub Tracker, Auto-commit |
@@ -74,7 +77,7 @@ These open in your browser with a short tour, with AI and without an account.
 | **[Search, Web &#38; Browsing](groups/search-web-and-browsing.md)** | 55 | Browser, 股票分析, Chrome |
 | **[Session Sidebar, Projects &#38; Naming](groups/session-sidebar-projects-and-naming.md)** | 81 | Drafts, Open project, Pi Sessions |
 | **[Telemetry, Speed &#38; Host Monitors](groups/telemetry-speed-and-host-monitors.md)** | 33 | Telemetry, Langfuse, Token Speed |
-| **[Themes &#38; Appearance](groups/themes-and-appearance.md)** | 65 | Themes, Afterlight, Mochi |
+| **[Themes &#38; Appearance](groups/themes-and-appearance.md)** | 65 | Themes, Afterlight, Fonts |
 | **[UI Layout, Input &#38; Accessibility](groups/ui-layout-input-and-accessibility.md)** | 58 | Reader, PowerToys, Version |
 | **[Voice, Dictation &#38; Media](groups/voice-dictation-and-media.md)** | 46 | Codex Audiogen, Pi Image Studio, Voice |
 
@@ -126,8 +129,8 @@ We look for new plugins every morning. How often we look again at one we know de
 
 | Checked | Which | Plugins |
 | --- | --- | ---: |
-| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 882 |
-| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 273 |
+| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 883 |
+| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 272 |
 | Every week | Changed in the last 2 months | 0 |
 | Every month | No change for longer than that, or archived by its author | 1 |
 

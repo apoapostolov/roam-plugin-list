@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Git, PRs &#38; Code Review
 
-[All groups](../README.md#all-plugins-by-group) · 55 plugins · last updated 28 December 2026, 11:17 UTC
+[All groups](../README.md#all-plugins-by-group) · 55 plugins · last updated 28 December 2026, 11:56 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 

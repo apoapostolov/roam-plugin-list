@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Notes, Learning &#38; Onboarding
 
-[All groups](../README.md#all-plugins-by-group) · 71 plugins · 8 ready to try · last updated 28 December 2026, 11:17 UTC
+[All groups](../README.md#all-plugins-by-group) · 71 plugins · 9 ready to try · last updated 28 December 2026, 11:56 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -12,6 +12,7 @@
 | **[Viewer](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/viewer)**<br>by Rui Carmo<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=rcarmo.viewer&utm_source=github)** | Shows drawings and 3D models next to the conversation. | 71 | 26 Dec | 27 Dec,<br>every day |
 | **[Understanding](https://github.com/tmdgusya/Understanding)**<br>by tmdgusya<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=roach.understanding-map&utm_source=github)** | Learn a topic as a map. An idea lights up once you can explain it. | 38 | 23 Dec | 27 Dec,<br>every day |
 | **[Meal plan](https://github.com/anulman/pippi/tree/main/examples/meal-plan)**<br>by Aidan Nulman<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=meal.plan&utm_source=github)** | A week of dinners and one shopping list, for you and Pi together. | 3 | 24 Dec | 27 Dec,<br>every day |
+| **[Workbench](https://github.com/Excoriate/pi-roam-workbench)**<br>by Alex<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=stdlib.workbench&utm_source=github)** | Turns an answer with a sequence diagram into a walk, step by step. You can guess first. | 3 | 23 Dec | 27 Dec,<br>every day |
 | **[Model viewer](https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/model-viewer)**<br>by LJimmy9<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=jl.model-viewer&utm_source=github)** | Opens 3D models beside the chat, to turn and look at from all sides. |  | 24 Dec | 27 Dec,<br>every day |
 | **[Calendar](https://github.com/monk3yd/pi-roam-calendar)**<br>by Juan Gajardo<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=monk3yd.calendar&utm_source=github)** | A calendar that you and Pi share. |  | 24 Dec | 27 Dec,<br>every day |
 | **[Notebook](https://github.com/lutfikeskin/pi-roam-notebook)**<br>by lutfikeskin<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=local.notebook&utm_source=github)** | Opens Jupyter notebooks beside the chat, to read and change. |  | 23 Dec | 27 Dec,<br>every day |
@@ -29,7 +30,6 @@
 | **[Notes for the agent](https://github.com/cad0p/pi-napkin/tree/HEAD/roam/context)**<br>by cad0p<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pc.napkin&utm_source=github) (untested) | Lets the agent find and read your notes. | 4 | 25 Dec | 27 Dec,<br>every 3 days |
 | **[3D Model Viewer](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/model-viewer)**<br>by なるみ<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=narumiruna.model-viewer&utm_source=github) (untested) | Open 3D models beside the conversation and rotate, pan or zoom to inspect them. Requires pi.files. | 3 | 25 Dec | 27 Dec,<br>every day |
 | **[Slides](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/slides)**<br>by なるみ<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=narumiruna.slides&utm_source=github) (untested) | Play interactive Slidev presentations beside your conversation or in full screen. Requires pi.files, pi.sessions, pi.transcript. | 3 | 25 Dec | 27 Dec,<br>every day |
-| **[Workbench](https://github.com/Excoriate/pi-roam-workbench)**<br>by Alex<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=stdlib.workbench&utm_source=github) (untested) | Explain code from first principles, follow data across boundaries and test your predictions in chat. | 3 | 23 Dec | 27 Dec,<br>every 3 days |
 | **[科研看板](https://github.com/wangyePHD/pi-roam-plugins/tree/main/plugins/wangye-research)**<br>by wangyePHD<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=wangye.research&utm_source=github) (untested) | 当前会话的独立科研分屏，交互图表、实验进度与论文图。 | 2 | 27 Dec | 27 Dec,<br>every day |
 | **[分层记忆](https://github.com/wangyePHD/pi-roam-plugins/tree/main/plugins/wangye-memory)**<br>by wangyePHD<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=wangye.memory&utm_source=github) (untested) | 个人偏好、项目知识与会话记忆，本地混合检索、预算与质量管理。 | 2 | 26 Dec | 27 Dec,<br>every day |
 | **[draw.io](https://github.com/ethanolivertroy/pi-roam-plugins/tree/main/plugins/drawio)**<br>by Ethan Troy<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=troy.drawio&utm_source=github) (untested) | Editable draw.io diagrams with local revisions and agent tools. | 2 | 26 Dec | 27 Dec,<br>every day |
