@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Inbox, Boards &#38; Notifications
 
-[All groups](../README.md#all-plugins-by-group) · 35 plugins · 3 ready to try · last updated 28 December 2026, 13:16 UTC
+[All groups](../README.md#all-plugins-by-group) · 35 plugins · 3 ready to try · last updated 29 December 2026, 06:40 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 

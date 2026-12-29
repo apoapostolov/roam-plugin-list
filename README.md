@@ -3,7 +3,7 @@
 
 Every plugin we know for Pi Roam, the app for working with the AI agent Pi. Look through them here, or [search and try them in your browser](https://roam-plugins.opendev.page/?utm_source=github) without installing anything.
 
-**1,388 plugins · 52 tested and ready to try · last updated 28 December 2026, 13:16 UTC**
+**1,389 plugins · 52 tested and ready to try · last updated 29 December 2026, 06:40 UTC**
 
 ## Ready to try
 
@@ -90,7 +90,7 @@ These open in your browser with a short tour, with AI and without an account.
 | **[Session Sidebar, Projects &#38; Naming](groups/session-sidebar-projects-and-naming.md)** | 115 | Studio, Drafts, Open project |
 | **[Telemetry, Speed &#38; Host Monitors](groups/telemetry-speed-and-host-monitors.md)** | 40 | Telemetry, Langfuse, Token Speed |
 | **[Themes &#38; Appearance](groups/themes-and-appearance.md)** | 79 | Themes, Afterlight, Fonts |
-| **[UI Layout, Input &#38; Accessibility](groups/ui-layout-input-and-accessibility.md)** | 54 | Reader, PowerToys, Version |
+| **[UI Layout, Input &#38; Accessibility](groups/ui-layout-input-and-accessibility.md)** | 55 | Reader, PowerToys, Version |
 | **[Voice, Dictation &#38; Media](groups/voice-dictation-and-media.md)** | 71 | Inline images, Codex Audiogen, Pi Image Studio |
 
 ## Most stars
@@ -103,7 +103,7 @@ One plugin per repository. The stars belong to the whole repository.
 | **[Lusor Phone Use](https://github.com/lusor-ai/lusor/tree/main/packages/pi/roam)**<br>by Lusor<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=lusor.phone-use&utm_source=github) (untested) | Control real iPhones and Android phones and extract mobile app data through Lusor. | 2,236 |
 | **[Codex Audiogen](https://github.com/IgorWarzocha/howaboua-agent-stuff/tree/main/roam/plugins/codex-audiogen)**<br>by Howaboua<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=howaboua.audiogen&utm_source=github) (untested) | Generate, extend, and audition stereo audio via Codex Sound. | 454 |
 | **[Posthorse](https://github.com/fitchmultz/pi-posthorse/tree/main/roam)**<br>by fitchmultz<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=posthorse&utm_source=github) (untested) | Keep task notes, check context usage, and pick up where you left off after rollover. | 328 |
-| **[Agent Capsule](https://github.com/agentcapsule/agent-capsule/tree/HEAD/integrations/pi-roam)**<br>by agentcapsule<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=agentcapsule.capsule&utm_source=github) (untested) | Saves and imports text conversations without starting a model. | 281 |
+| **[Agent Capsule](https://github.com/agentcapsule/agent-capsule/tree/HEAD/integrations/pi-roam)**<br>by agentcapsule<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=agentcapsule.capsule&utm_source=github) (untested) | Saves and imports text conversations without starting a model. | 303 |
 | **[Browser](https://github.com/fitchmultz/pi-agent-browser-native/tree/main/roam)**<br>by fitchmultz<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=fitchmultz.agent-browser&utm_source=github) (untested) | Browser automation and web search tools with persistent shared sign-in profiles for Pi Roam. | 269 |
 | **[Antigravity](https://github.com/PyModel/antigravity-mcp)**<br>by PyModel<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pymodel.antigravity&utm_source=github) (untested) | Use the models available to this device's Antigravity CLI account. | 174 |
 | **[Goal X](https://github.com/tmonk/pi-goal-x/tree/main/roam)**<br>by Thomas Monk<br>**[Try&nbsp;it](https://roam-plugins.opendev.page/?p=pi-goal-x&utm_source=github)** | Give Pi a goal and it keeps working until it is done and checked. | 155 |
@@ -141,12 +141,12 @@ We look for new plugins every morning. How often we look again at one we know de
 
 | Checked | Which | Plugins |
 | --- | --- | ---: |
-| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 1,106 |
-| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 279 |
+| Every day | Ready to try, code read by an AI, 25 stars or more, or changed in the last 3 days | 1,056 |
+| Every 3 days | 5 stars or more, or changed in the last 2 weeks | 330 |
 | Every week | Changed in the last 2 months | 0 |
 | Every month | No change for longer than that, or archived by its author | 1 |
 
-An AI has read the code of 73 of them before we listed them, and reads it again when it changes. The page of each group says which. That is no guarantee.
+An AI has read the code of 87 of them before we listed them, and reads it again when it changes. The page of each group says which. That is no guarantee.
 
 **A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.**
 

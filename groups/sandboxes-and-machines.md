@@ -1,7 +1,7 @@
 <!-- Made by pages.mjs from data/all.json. Changes here are written over the next morning. -->
 # Sandboxes &#38; Machines
 
-[All groups](../README.md#all-plugins-by-group) · 40 plugins · last updated 28 December 2026, 13:16 UTC
+[All groups](../README.md#all-plugins-by-group) · 40 plugins · last updated 29 December 2026, 06:40 UTC
 
 "Try it" opens the plugin in your browser. Untested ones are installed first, which takes a minute or two and may not work. A plugin can read everything in your Roam. Being listed here does not mean that anybody has checked it.
 
@@ -40,7 +40,7 @@
 | **[Hetzner Cloud VMs](https://github.com/narkaTee/pi-roam-hcloud)**<br>by narkaTee<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=narkatee.hcloud&utm_source=github) (untested) | Provision a Hetzner Cloud VM and use it as a Pi Roam machine over SSH. |  | 26 Dec | 28 Dec,<br>every day |
 | **[Bunker](https://github.com/thurstonsand/ansiblonomicon/tree/main/bootstrap/capabilities/roam/plugin)**<br>by Thurston Sandberg<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=yorha.bunker&utm_source=github) (untested) | The SSH machines this Pi's sessions work on. |  | 26 Dec | 28 Dec,<br>every day |
 | **[Marbat](https://github.com/GholesrolK/pi-marbat)**<br>by GholesrolK<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=marbat&utm_source=github) (untested) | Connects Pi to local-network inference machines and shows which are busy. |  | 26 Dec | 28 Dec,<br>every day |
-| **[Sprite host](https://github.com/doitian/pi-roam-sprites/tree/main/plugin)**<br>by ian<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=ian.sprite&utm_source=github) (untested) | Runs this Pi on a Fly.io Sprite: starts sessions from webhooks and schedules, and keeps the Sprite awake while there is work. |  | 26 Dec | 28 Dec,<br>every day |
+| **[Sprite host](https://github.com/doitian/pi-roam-sprites/tree/main/plugin)**<br>by ian<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=ian.sprite&utm_source=github) (untested) | Runs this Pi on a Fly.io Sprite: starts sessions from webhooks and schedules, and keeps the Sprite awake while there is work. |  | 26 Dec | 28 Dec,<br>every 3 days |
 | **[Container](https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/container)**<br>by LJimmy9<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=jl.container&utm_source=github) (untested) | A button above the message box puts a chat in a Podman container of its own, deleted with the chat. |  | 24 Dec | 28 Dec,<br>every day |
 | **[Machines of hc](https://github.com/ryg40/tenant-pi-roam-core/tree/portable-core/plugins-local/hc-machines)**<br>by ryg40<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=tenant.hc-machines&utm_source=github) (untested) | The computers that hc reaches, their state, and connecting, renaming and forgetting one, for owners |  | 24 Dec | 27 Dec,<br>every 3 days |
 | **[Hypercube machines](https://github.com/riscdanger/hypercube/tree/HEAD/schematics/pi)**<br>by riscdanger<br>[Try&nbsp;it](https://roam-plugins.opendev.page/?p=autonaut.hypercube&utm_source=github) (untested) | Runs agents' tools in sandbox machines built by hypercube. |  | 24 Dec | 27 Dec,<br>every 3 days |
